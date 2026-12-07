@@ -5513,8 +5513,8 @@
             ]
         },
         "26.3": {
-            "latest": "26.3-66.1.10",
-            "recommended": "26.3-66.1.10",
+            "latest": "26.3-66.1.11",
+            "recommended": "26.3-66.1.11",
             "versions": [
                 "26.3-66.0.0",
                 "26.3-66.0.2",
@@ -5536,7 +5536,8 @@
                 "26.3-66.1.5",
                 "26.3-66.1.8",
                 "26.3-66.1.9",
-                "26.3-66.1.10"
+                "26.3-66.1.10",
+                "26.3-66.1.11"
             ]
         }
     },
@@ -202318,11 +202319,56 @@
                     "hash": "de3430db2ffdec98aa39d734acf8c3cd"
                 }
             },
-            "latest": true,
+            "latest": false,
             "longversion": "26.3-66.1.10",
             "mcversion": "26.3",
-            "recommended": true,
+            "recommended": false,
             "version": "66.1.10"
+        },
+        "26.3-66.1.11": {
+            "build": 11,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "hash": "46f7c074101ba67ac57bdf52b99164cb"
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "hash": "4ee0a514d4119ab08511fd6161e760bf"
+                },
+                "mdk": {
+                    "classifier": "mdk",
+                    "extension": "zip",
+                    "hash": "8b71daafb43ff0ebd2fa80579a08e061"
+                },
+                "shim": {
+                    "classifier": "shim",
+                    "extension": "jar",
+                    "hash": "18171554b915057741c113fd63ffc632"
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "hash": "aaf90e97fb3b7968c26518f9ca41a0e1"
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "hash": "105bba2b69ca605f92da24ccf13d9264"
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "hash": "b882eae0137f058950235432ae5af832"
+                }
+            },
+            "latest": true,
+            "longversion": "26.3-66.1.11",
+            "mcversion": "26.3",
+            "recommended": true,
+            "version": "66.1.11"
         },
         "26.3-66.1.2": {
             "build": 2,
