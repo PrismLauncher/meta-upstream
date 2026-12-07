@@ -5513,8 +5513,8 @@
             ]
         },
         "26.3": {
-            "latest": "26.3-66.1.9",
-            "recommended": "26.3-66.1.9",
+            "latest": "26.3-66.1.10",
+            "recommended": "26.3-66.1.10",
             "versions": [
                 "26.3-66.0.0",
                 "26.3-66.0.2",
@@ -5535,7 +5535,8 @@
                 "26.3-66.1.4",
                 "26.3-66.1.5",
                 "26.3-66.1.8",
-                "26.3-66.1.9"
+                "26.3-66.1.9",
+                "26.3-66.1.10"
             ]
         }
     },
@@ -202278,6 +202279,51 @@
             "recommended": false,
             "version": "66.1.1"
         },
+        "26.3-66.1.10": {
+            "build": 10,
+            "files": {
+                "changelog": {
+                    "classifier": "changelog",
+                    "extension": "txt",
+                    "hash": "a997c66d1a1c7f9ce5619402b1be5966"
+                },
+                "installer": {
+                    "classifier": "installer",
+                    "extension": "jar",
+                    "hash": "a05a43a96b694e0a362255ee7317c560"
+                },
+                "mdk": {
+                    "classifier": "mdk",
+                    "extension": "zip",
+                    "hash": "a5ef2940c74d126d766732df011d035c"
+                },
+                "shim": {
+                    "classifier": "shim",
+                    "extension": "jar",
+                    "hash": "05516db655ae14998fda0f778abfab0a"
+                },
+                "sources": {
+                    "classifier": "sources",
+                    "extension": "jar",
+                    "hash": "cb074462b96b94d03e297c96e4f8d707"
+                },
+                "universal": {
+                    "classifier": "universal",
+                    "extension": "jar",
+                    "hash": "e0f0f8a933ceaa7a65dd020a0753b4e8"
+                },
+                "userdev": {
+                    "classifier": "userdev",
+                    "extension": "jar",
+                    "hash": "de3430db2ffdec98aa39d734acf8c3cd"
+                }
+            },
+            "latest": true,
+            "longversion": "26.3-66.1.10",
+            "mcversion": "26.3",
+            "recommended": true,
+            "version": "66.1.10"
+        },
         "26.3-66.1.2": {
             "build": 2,
             "files": {
@@ -202542,10 +202588,10 @@
                     "hash": "d0dbffd09d03f699a38208483b9c07f8"
                 }
             },
-            "latest": true,
+            "latest": false,
             "longversion": "26.3-66.1.9",
             "mcversion": "26.3",
-            "recommended": true,
+            "recommended": false,
             "version": "66.1.9"
         }
     }
