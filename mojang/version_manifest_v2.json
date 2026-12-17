@@ -1,2537 +1,2546 @@
 {
     "latest": {
-        "release": "26.4",
-        "snapshot": "26.4.1-rc-4"
+        "release": "26.4.1",
+        "snapshot": "26.4.1"
     },
     "versions": [
         {
             "complianceLevel": 1,
+            "id": "26.4.1",
+            "releaseTime": "2026-12-17T14:36:40+00:00",
+            "sha1": "2e78ccd27d8b41f8450ba452a9d47689ee544578",
+            "time": "2026-12-17T14:42:22+00:00",
+            "type": "release",
+            "url": "https://piston-meta.mojang.com/v1/packages/2e78ccd27d8b41f8450ba452a9d47689ee544578/26.4.1.json"
+        },
+        {
+            "complianceLevel": 1,
             "id": "26.4.1-rc-4",
             "releaseTime": "2026-12-16T13:12:00+00:00",
-            "sha1": "86f5f8d5fe17f4d60af704a6891d286b48623278",
-            "time": "2026-12-16T13:19:46+00:00",
+            "sha1": "434d0663106bf0bbde691879421cef1fe7c9a954",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/86f5f8d5fe17f4d60af704a6891d286b48623278/26.4.1-rc-4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/434d0663106bf0bbde691879421cef1fe7c9a954/26.4.1-rc-4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4.1-rc-3",
             "releaseTime": "2026-12-15T14:17:22+00:00",
-            "sha1": "5f265ec6f81f0af5ea70c3ab380322b39547407c",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "f1491bf64452fa1677f97d724ae8dac25fd8c859",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5f265ec6f81f0af5ea70c3ab380322b39547407c/26.4.1-rc-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f1491bf64452fa1677f97d724ae8dac25fd8c859/26.4.1-rc-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4.1-rc-2",
             "releaseTime": "2026-12-14T14:09:59+00:00",
-            "sha1": "3b984346a8ae3159291014475e5bab026bf7e64b",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "168f04436ce36db15fc60f0b15a95856643a390c",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3b984346a8ae3159291014475e5bab026bf7e64b/26.4.1-rc-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/168f04436ce36db15fc60f0b15a95856643a390c/26.4.1-rc-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4.1-rc-1",
             "releaseTime": "2026-12-10T10:08:56+00:00",
-            "sha1": "ea4388f7bd5009b9c476a45a7e1c765873202b16",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "dd87d921756cdd716e7dbbd038a05bdee7e3ebe7",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ea4388f7bd5009b9c476a45a7e1c765873202b16/26.4.1-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/dd87d921756cdd716e7dbbd038a05bdee7e3ebe7/26.4.1-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4",
             "releaseTime": "2026-12-08T09:55:40+00:00",
-            "sha1": "67885e848c37bd8162a7589cbe2891d556483556",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "939140a66838424aa7b3e2e2457bdfba2577f29c",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/67885e848c37bd8162a7589cbe2891d556483556/26.4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/939140a66838424aa7b3e2e2457bdfba2577f29c/26.4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-rc-2",
             "releaseTime": "2026-12-07T15:21:27+00:00",
-            "sha1": "a63188ca269d79bd4aec25f531d267562cd83df2",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "ecb8795d05bd342528d75a79fd9e9dd48a5b033e",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a63188ca269d79bd4aec25f531d267562cd83df2/26.4-rc-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ecb8795d05bd342528d75a79fd9e9dd48a5b033e/26.4-rc-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-rc-1",
             "releaseTime": "2026-12-03T12:29:10+00:00",
-            "sha1": "b0bd91530e4bb6d5d85b301ecb0a7fc852a89f3b",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "2e47c52e76a52e73f8584da8f6a616b9411d83f4",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b0bd91530e4bb6d5d85b301ecb0a7fc852a89f3b/26.4-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2e47c52e76a52e73f8584da8f6a616b9411d83f4/26.4-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-pre-3",
             "releaseTime": "2026-12-01T13:01:32+00:00",
-            "sha1": "7388161aef5ae651652a9396256c00e7cac88d16",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "f78058b904e0ac6aa5810a4ecd795d6fdb749403",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7388161aef5ae651652a9396256c00e7cac88d16/26.4-pre-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f78058b904e0ac6aa5810a4ecd795d6fdb749403/26.4-pre-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-pre-2",
             "releaseTime": "2026-11-27T10:00:38+00:00",
-            "sha1": "2ced1607e0d63ed2b6c49e8d9cd2b9b6a76cb884",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "cd14a8940b12a0f6b903c38fe650815915d13719",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2ced1607e0d63ed2b6c49e8d9cd2b9b6a76cb884/26.4-pre-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cd14a8940b12a0f6b903c38fe650815915d13719/26.4-pre-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-pre-1",
             "releaseTime": "2026-11-24T12:48:31+00:00",
-            "sha1": "7d0486b583a713aaf63e0b38e32e13758cac4e13",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "4594ee378470b965d820bafd44bab186ca045b76",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7d0486b583a713aaf63e0b38e32e13758cac4e13/26.4-pre-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/4594ee378470b965d820bafd44bab186ca045b76/26.4-pre-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-10",
             "releaseTime": "2026-11-17T16:02:02+00:00",
-            "sha1": "4ff600cc865617d03d5e9fa6585b561a8b5bbc46",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "c0413f0ab0cdd77c38102c6cdd8f215a7b557fbc",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4ff600cc865617d03d5e9fa6585b561a8b5bbc46/26.4-snapshot-10.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c0413f0ab0cdd77c38102c6cdd8f215a7b557fbc/26.4-snapshot-10.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-9",
             "releaseTime": "2026-11-17T12:58:45+00:00",
-            "sha1": "4c7e116f1c5be79a856baec3f7efc5ff89e8d030",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "1b5915eb48e61629a4faf0a32e8988a464ea2673",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4c7e116f1c5be79a856baec3f7efc5ff89e8d030/26.4-snapshot-9.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/1b5915eb48e61629a4faf0a32e8988a464ea2673/26.4-snapshot-9.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-8",
             "releaseTime": "2026-11-10T14:20:05+00:00",
-            "sha1": "5a1956c9c49e022543b49d5ddb8500c1d07bfad2",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "275fce6503a9e726e82b5186b91317b0fb3af164",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5a1956c9c49e022543b49d5ddb8500c1d07bfad2/26.4-snapshot-8.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/275fce6503a9e726e82b5186b91317b0fb3af164/26.4-snapshot-8.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-7",
             "releaseTime": "2026-11-03T13:08:56+00:00",
-            "sha1": "d63edeee65c947b50dc0c3849f896498aa152fe7",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "af1f90e79cadc5009024e81fd742eb7583c23da1",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d63edeee65c947b50dc0c3849f896498aa152fe7/26.4-snapshot-7.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/af1f90e79cadc5009024e81fd742eb7583c23da1/26.4-snapshot-7.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-6",
             "releaseTime": "2026-10-27T13:40:29+00:00",
-            "sha1": "636902832cdde22ba066a1e283469b2dbcac4f86",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "3f7e32801e8db9f4a01185632749efcf8d584c6e",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/636902832cdde22ba066a1e283469b2dbcac4f86/26.4-snapshot-6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/3f7e32801e8db9f4a01185632749efcf8d584c6e/26.4-snapshot-6.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-5",
             "releaseTime": "2026-10-20T12:15:06+00:00",
-            "sha1": "aa1ebc5f148e040760d02e554cc4c4e61aa75cea",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "24a663d143fcdec276d6574c00a21ff9dcf2f176",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/aa1ebc5f148e040760d02e554cc4c4e61aa75cea/26.4-snapshot-5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/24a663d143fcdec276d6574c00a21ff9dcf2f176/26.4-snapshot-5.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-4",
             "releaseTime": "2026-10-13T12:05:46+00:00",
-            "sha1": "b216291cb933a3e30ac95e4c3ebba97593684ab1",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "5bb731514439b871c1cbdfffb5a774b116037213",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b216291cb933a3e30ac95e4c3ebba97593684ab1/26.4-snapshot-4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5bb731514439b871c1cbdfffb5a774b116037213/26.4-snapshot-4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-3",
             "releaseTime": "2026-10-06T12:54:26+00:00",
-            "sha1": "1d8e84466fb1d9343490cc4745227fed841b924a",
-            "time": "2026-12-16T06:58:52+00:00",
+            "sha1": "a3141916cd92669a94693693fcf793ab9ff8c440",
+            "time": "2026-12-17T07:01:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/1d8e84466fb1d9343490cc4745227fed841b924a/26.4-snapshot-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a3141916cd92669a94693693fcf793ab9ff8c440/26.4-snapshot-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-2",
             "releaseTime": "2026-09-29T11:32:57+00:00",
-            "sha1": "69082caa8ecf26043634898acc244681ee520fef",
-            "time": "2026-12-16T06:58:11+00:00",
+            "sha1": "be98c7c4f948d9cd3599b281cfb0aa28d6fecca7",
+            "time": "2026-12-17T07:00:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/69082caa8ecf26043634898acc244681ee520fef/26.4-snapshot-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/be98c7c4f948d9cd3599b281cfb0aa28d6fecca7/26.4-snapshot-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.4-snapshot-1",
             "releaseTime": "2026-09-22T13:38:53+00:00",
-            "sha1": "ca79e7b20bca6fede07c3db1a1b9b241a5732fb3",
-            "time": "2026-12-16T06:58:11+00:00",
+            "sha1": "1acf25a2d3bdfcc9dce415ed3f494a008afc964f",
+            "time": "2026-12-17T07:00:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ca79e7b20bca6fede07c3db1a1b9b241a5732fb3/26.4-snapshot-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/1acf25a2d3bdfcc9dce415ed3f494a008afc964f/26.4-snapshot-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3",
             "releaseTime": "2026-09-15T11:23:02+00:00",
-            "sha1": "525e2763259cf45a05f6980def57a309ae9615d2",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "8a56e718e635b6285e362744be29149f3402cc6c",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/525e2763259cf45a05f6980def57a309ae9615d2/26.3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8a56e718e635b6285e362744be29149f3402cc6c/26.3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-rc-3",
             "releaseTime": "2026-09-14T12:58:38+00:00",
-            "sha1": "b32a8ad66c9fabc6c0dad09ba563c999a8eb62c8",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "7da8e45ba64c35bb0d55fe27afde27ffc6df924a",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b32a8ad66c9fabc6c0dad09ba563c999a8eb62c8/26.3-rc-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7da8e45ba64c35bb0d55fe27afde27ffc6df924a/26.3-rc-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-rc-2",
             "releaseTime": "2026-09-11T10:34:40+00:00",
-            "sha1": "0dc14d9e0c0d4feb70d640a1cf191a0b3ffb98cc",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "505b04692a0d31726838c67fdce3ba44bba740bd",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/0dc14d9e0c0d4feb70d640a1cf191a0b3ffb98cc/26.3-rc-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/505b04692a0d31726838c67fdce3ba44bba740bd/26.3-rc-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-rc-1",
             "releaseTime": "2026-09-10T11:28:25+00:00",
-            "sha1": "ad7c37770328df187c364a7b3704e6047df503b1",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "996c90f5423b688165c4951fcec644d7e7360f02",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ad7c37770328df187c364a7b3704e6047df503b1/26.3-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/996c90f5423b688165c4951fcec644d7e7360f02/26.3-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-pre-3",
             "releaseTime": "2026-09-08T13:04:44+00:00",
-            "sha1": "a7c9d13dc637f2c838aadd069acd7ce787216e01",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "f46f72d3811633d5641aef5e5d11cc49cf488a9e",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a7c9d13dc637f2c838aadd069acd7ce787216e01/26.3-pre-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f46f72d3811633d5641aef5e5d11cc49cf488a9e/26.3-pre-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-pre-2",
             "releaseTime": "2026-09-04T11:54:52+00:00",
-            "sha1": "24a41e12c0ed1761ce71ee96b66d02bbaef6c3f8",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "a124b1ddac32c2186c90567ac77b1ed4cb118b8e",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/24a41e12c0ed1761ce71ee96b66d02bbaef6c3f8/26.3-pre-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a124b1ddac32c2186c90567ac77b1ed4cb118b8e/26.3-pre-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-pre-1",
             "releaseTime": "2026-09-01T11:29:01+00:00",
-            "sha1": "8b0bcc6205028ef8467ab9417e56f1e4811c8437",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "bd7fa8953733e22f03a9a972baf031e67fc951bf",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8b0bcc6205028ef8467ab9417e56f1e4811c8437/26.3-pre-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bd7fa8953733e22f03a9a972baf031e67fc951bf/26.3-pre-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-10",
             "releaseTime": "2026-08-25T12:53:43+00:00",
-            "sha1": "2db00425ab09f6815fa2011f1aebead6de5154cb",
-            "time": "2026-12-16T06:57:31+00:00",
+            "sha1": "8733b07f3c5d23ec5919e65d334825d93b0f9bb7",
+            "time": "2026-12-17T06:59:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2db00425ab09f6815fa2011f1aebead6de5154cb/26.3-snapshot-10.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8733b07f3c5d23ec5919e65d334825d93b0f9bb7/26.3-snapshot-10.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-9",
             "releaseTime": "2026-08-17T11:46:16+00:00",
-            "sha1": "a5989b7e316e7f0bb9f63092d5d05577a86d9d0b",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "f4a0804765f6c5d4a1f68496eb53b5a2149c9bb2",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a5989b7e316e7f0bb9f63092d5d05577a86d9d0b/26.3-snapshot-9.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f4a0804765f6c5d4a1f68496eb53b5a2149c9bb2/26.3-snapshot-9.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-8",
             "releaseTime": "2026-08-12T09:39:37+00:00",
-            "sha1": "3cb851908d6960a63072dae26a36f6a1b449479e",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "94eaeb48ff3495beee863a5b0e7f8e7c47306720",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3cb851908d6960a63072dae26a36f6a1b449479e/26.3-snapshot-8.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/94eaeb48ff3495beee863a5b0e7f8e7c47306720/26.3-snapshot-8.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-7",
             "releaseTime": "2026-08-04T11:49:07+00:00",
-            "sha1": "8ef989a6828a3a12d848773658bc05da5e886f0d",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "adc43521d25f954e045687a3a464c0b7525f30a2",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8ef989a6828a3a12d848773658bc05da5e886f0d/26.3-snapshot-7.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/adc43521d25f954e045687a3a464c0b7525f30a2/26.3-snapshot-7.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-6",
             "releaseTime": "2026-07-28T12:25:51+00:00",
-            "sha1": "d0c6f5251012b02d53a7bf15572e94944e3a9e04",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "a63a14b7bb791e4158e3fc44251c501191e4de78",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d0c6f5251012b02d53a7bf15572e94944e3a9e04/26.3-snapshot-6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a63a14b7bb791e4158e3fc44251c501191e4de78/26.3-snapshot-6.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-5",
             "releaseTime": "2026-07-21T11:45:42+00:00",
-            "sha1": "f066d2b791bd99f652d7a7b032fe1c07478235ae",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "35aec9b91c397956e8934f6d2776908d018ddf61",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f066d2b791bd99f652d7a7b032fe1c07478235ae/26.3-snapshot-5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/35aec9b91c397956e8934f6d2776908d018ddf61/26.3-snapshot-5.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-4",
             "releaseTime": "2026-07-16T13:59:30+00:00",
-            "sha1": "3eef4666fa55605859b3859829f823100be610c0",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "0e57da52599848562f88d69cc68a61cbc2093da7",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3eef4666fa55605859b3859829f823100be610c0/26.3-snapshot-4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0e57da52599848562f88d69cc68a61cbc2093da7/26.3-snapshot-4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-3",
             "releaseTime": "2026-07-07T12:03:01+00:00",
-            "sha1": "cb678675a8ffb2b8af9de7e34f8d2c069e191645",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "ddc91719cf9b158d2ad1e0cd50f708345a09d2f7",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/cb678675a8ffb2b8af9de7e34f8d2c069e191645/26.3-snapshot-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ddc91719cf9b158d2ad1e0cd50f708345a09d2f7/26.3-snapshot-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-2",
             "releaseTime": "2026-06-30T12:45:43+00:00",
-            "sha1": "e16d7b76207dc33e48327122affe45d2edddbb77",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "e6a1d0a4d834b4470fb4912576ac361c0722e61e",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e16d7b76207dc33e48327122affe45d2edddbb77/26.3-snapshot-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e6a1d0a4d834b4470fb4912576ac361c0722e61e/26.3-snapshot-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.3-snapshot-1",
             "releaseTime": "2026-06-23T11:57:02+00:00",
-            "sha1": "7485681ffaeb1ea1151c90b6de9304b1dad8dd51",
-            "time": "2026-12-16T06:56:51+00:00",
+            "sha1": "b52daff21e5826e3d9e041191839d8d0c2baa338",
+            "time": "2026-12-17T06:59:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7485681ffaeb1ea1151c90b6de9304b1dad8dd51/26.3-snapshot-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b52daff21e5826e3d9e041191839d8d0c2baa338/26.3-snapshot-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2",
             "releaseTime": "2026-06-16T12:03:33+00:00",
-            "sha1": "f0928807c1b2ea03b0ed52f8a0f3d45d68ced825",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "fee09fdb5a5345b3299abdf8c3bf3510ecbb145a",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/f0928807c1b2ea03b0ed52f8a0f3d45d68ced825/26.2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/fee09fdb5a5345b3299abdf8c3bf3510ecbb145a/26.2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-rc-2",
             "releaseTime": "2026-06-12T11:32:28+00:00",
-            "sha1": "5b5c452a1d21da072db7c0a5c1f28698f66cb268",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "ae27420395e866a1540423a33b855e5868c043f5",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5b5c452a1d21da072db7c0a5c1f28698f66cb268/26.2-rc-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ae27420395e866a1540423a33b855e5868c043f5/26.2-rc-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-rc-1",
             "releaseTime": "2026-06-11T11:57:50+00:00",
-            "sha1": "ea8fd58266d6bc07de9bebb6e109b7924822855a",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "71459fdf5b90a2351bc9fd81df390ac06bfcaeaa",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ea8fd58266d6bc07de9bebb6e109b7924822855a/26.2-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/71459fdf5b90a2351bc9fd81df390ac06bfcaeaa/26.2-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-pre-6",
             "releaseTime": "2026-06-10T12:20:24+00:00",
-            "sha1": "e9637dafc30f998d7c6c1a6f21bcc3e3ab53142c",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "ba4cdcb342fd9972eb3035acbd5d50d610981bb9",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e9637dafc30f998d7c6c1a6f21bcc3e3ab53142c/26.2-pre-6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ba4cdcb342fd9972eb3035acbd5d50d610981bb9/26.2-pre-6.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-pre-5",
             "releaseTime": "2026-06-08T13:04:25+00:00",
-            "sha1": "97f4bf7a9fd487169c9c0e8ab2fd8d0e5b43a7f9",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "72e328172ddf1163a41e006e222ddcc4b5d7f098",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/97f4bf7a9fd487169c9c0e8ab2fd8d0e5b43a7f9/26.2-pre-5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/72e328172ddf1163a41e006e222ddcc4b5d7f098/26.2-pre-5.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-pre-4",
             "releaseTime": "2026-06-04T12:38:47+00:00",
-            "sha1": "b8569825a46e603e2c4091c0e777824831faf0cd",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "8b322c51755a49b01e60231906b0ae0c91691c8e",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b8569825a46e603e2c4091c0e777824831faf0cd/26.2-pre-4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8b322c51755a49b01e60231906b0ae0c91691c8e/26.2-pre-4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-pre-3",
             "releaseTime": "2026-06-02T11:48:29+00:00",
-            "sha1": "bdd8090ccf562d54d03151c2bb2066b77b4626a7",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "939d2c3f1fdd95646ec3ade634501f64196c8bb3",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/bdd8090ccf562d54d03151c2bb2066b77b4626a7/26.2-pre-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/939d2c3f1fdd95646ec3ade634501f64196c8bb3/26.2-pre-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-pre-2",
             "releaseTime": "2026-05-28T12:45:31+00:00",
-            "sha1": "6cd1786757b70514d01ec462962ffae7932f6ee1",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "9441ea988ab33b574b7308acd3d04bea9a3a2fd7",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6cd1786757b70514d01ec462962ffae7932f6ee1/26.2-pre-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9441ea988ab33b574b7308acd3d04bea9a3a2fd7/26.2-pre-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-pre-1",
             "releaseTime": "2026-05-26T13:48:31+00:00",
-            "sha1": "3aa49e860db2180d4634077696689f67c02e2c86",
-            "time": "2026-12-16T06:56:12+00:00",
+            "sha1": "c0d2adbde7fa52c7fec902c1cb97324346b046dd",
+            "time": "2026-12-17T06:58:20+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3aa49e860db2180d4634077696689f67c02e2c86/26.2-pre-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c0d2adbde7fa52c7fec902c1cb97324346b046dd/26.2-pre-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-8",
             "releaseTime": "2026-05-19T15:19:20+00:00",
-            "sha1": "ae8c0111096e27676e6d7b18b3fd77f6ee0bbec4",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "700a5532f227638ed43ecf54c99f69c4b599affa",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ae8c0111096e27676e6d7b18b3fd77f6ee0bbec4/26.2-snapshot-8.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/700a5532f227638ed43ecf54c99f69c4b599affa/26.2-snapshot-8.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-7",
             "releaseTime": "2026-05-12T12:24:28+00:00",
-            "sha1": "2371d3fce82536753c3166ead393770049884879",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "6ad1427100a41367d518e0c2f42d18176c03bc9a",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2371d3fce82536753c3166ead393770049884879/26.2-snapshot-7.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/6ad1427100a41367d518e0c2f42d18176c03bc9a/26.2-snapshot-7.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-6",
             "releaseTime": "2026-05-05T12:50:56+00:00",
-            "sha1": "e99d40bb48c21359faf07bf92fb671017c1ca320",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "47b983f7bf7f1a27995a52f318cfd3749c220554",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e99d40bb48c21359faf07bf92fb671017c1ca320/26.2-snapshot-6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/47b983f7bf7f1a27995a52f318cfd3749c220554/26.2-snapshot-6.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-5",
             "releaseTime": "2026-04-28T12:41:41+00:00",
-            "sha1": "b4cdbaf0879d90e5ff46af2ce7bb29731d0cd218",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "12674e8522188d2bd6b6d7f61aa60356a9802eed",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b4cdbaf0879d90e5ff46af2ce7bb29731d0cd218/26.2-snapshot-5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/12674e8522188d2bd6b6d7f61aa60356a9802eed/26.2-snapshot-5.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-4",
             "releaseTime": "2026-04-21T12:05:40+00:00",
-            "sha1": "c400b29c2f27f2e3f9c80127abf4de8de86f8208",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "fb7d14fb86cb6fcedf91d9924c81002773e90203",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c400b29c2f27f2e3f9c80127abf4de8de86f8208/26.2-snapshot-4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/fb7d14fb86cb6fcedf91d9924c81002773e90203/26.2-snapshot-4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-3",
             "releaseTime": "2026-04-14T11:30:34+00:00",
-            "sha1": "31a351a0dc777fe06656df20a0d14641110b25d6",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "81e737e01f9824a79c15ae2855334d8881d74546",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/31a351a0dc777fe06656df20a0d14641110b25d6/26.2-snapshot-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/81e737e01f9824a79c15ae2855334d8881d74546/26.2-snapshot-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-2",
             "releaseTime": "2026-04-09T12:26:35+00:00",
-            "sha1": "6af32730e978b9e5f099653696d381ca5e28a36f",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "9163fa61f13821c7006f82c0540c7d6cf73531ed",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6af32730e978b9e5f099653696d381ca5e28a36f/26.2-snapshot-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9163fa61f13821c7006f82c0540c7d6cf73531ed/26.2-snapshot-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1.2",
             "releaseTime": "2026-04-09T10:12:23+00:00",
-            "sha1": "9a11b900cff5fa17b1d3bbfc982ad6566d072362",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "b3013c0ca7ee49df3f76426290d178dab9bfd01e",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/9a11b900cff5fa17b1d3bbfc982ad6566d072362/26.1.2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b3013c0ca7ee49df3f76426290d178dab9bfd01e/26.1.2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1.2-rc-1",
             "releaseTime": "2026-04-08T12:47:45+00:00",
-            "sha1": "58db5c67d59288805da0dc275e5f2f3ae757aa32",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "f4c512e5a22faf6aafb1c9fc4f74ed9eb8bff4c7",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/58db5c67d59288805da0dc275e5f2f3ae757aa32/26.1.2-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f4c512e5a22faf6aafb1c9fc4f74ed9eb8bff4c7/26.1.2-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.2-snapshot-1",
             "releaseTime": "2026-04-07T11:52:43+00:00",
-            "sha1": "05ad1f1a7fcd24b297e70c51e7a06182bf6dc666",
-            "time": "2026-12-16T06:55:35+00:00",
+            "sha1": "ed340848d11eb3003128180904b281eef3acafd1",
+            "time": "2026-12-17T06:57:36+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/05ad1f1a7fcd24b297e70c51e7a06182bf6dc666/26.2-snapshot-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ed340848d11eb3003128180904b281eef3acafd1/26.2-snapshot-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26w14a",
             "releaseTime": "2026-04-01T12:13:30+00:00",
-            "sha1": "1a1c0e41e560a32fbc01c89bbf1eec2d61173795",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "9f69e07b17e47d0474fbae9bd93b2bee59c2c458",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/1a1c0e41e560a32fbc01c89bbf1eec2d61173795/26w14a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9f69e07b17e47d0474fbae9bd93b2bee59c2c458/26w14a.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1.1",
             "releaseTime": "2026-04-01T09:06:36+00:00",
-            "sha1": "5192ffb948879e2906cab5b21ee676eae43b3820",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "05196c486796d6c7a7723330b5016529e71e5d0b",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/5192ffb948879e2906cab5b21ee676eae43b3820/26.1.1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/05196c486796d6c7a7723330b5016529e71e5d0b/26.1.1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1.1-rc-1",
             "releaseTime": "2026-03-31T10:07:21+00:00",
-            "sha1": "46f77bff8e1c6769a980812c9b2814006849f41e",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "64f5eb65e3ba343e549718bede1304f5f15ed469",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/46f77bff8e1c6769a980812c9b2814006849f41e/26.1.1-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/64f5eb65e3ba343e549718bede1304f5f15ed469/26.1.1-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1",
             "releaseTime": "2026-03-24T12:11:04+00:00",
-            "sha1": "8053d0fce381ae313d060059b4d8f891ca1259f7",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "4607379d733dc2fdf463c113091332f5549dde54",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/8053d0fce381ae313d060059b4d8f891ca1259f7/26.1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/4607379d733dc2fdf463c113091332f5549dde54/26.1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-rc-3",
             "releaseTime": "2026-03-23T11:11:54+00:00",
-            "sha1": "a1ccf5590b5406544f44671d193400aed2bfd6fc",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "db0e026cd043ef9046571c97993fd6b3d3ce8175",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a1ccf5590b5406544f44671d193400aed2bfd6fc/26.1-rc-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/db0e026cd043ef9046571c97993fd6b3d3ce8175/26.1-rc-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-rc-2",
             "releaseTime": "2026-03-20T10:21:13+00:00",
-            "sha1": "c6f217875cfdc6b6e3a1cf5dae7a10efb2677446",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "e8efac9e3b4ee4dc63cc1b408507a712dd8cd3fb",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c6f217875cfdc6b6e3a1cf5dae7a10efb2677446/26.1-rc-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e8efac9e3b4ee4dc63cc1b408507a712dd8cd3fb/26.1-rc-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-rc-1",
             "releaseTime": "2026-03-19T14:48:47+00:00",
-            "sha1": "7638bfdd376380285923209d7cf13c4f49ff0ae6",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "8c7c41150ec2c5826ca4e68ba9912679e5b27e52",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7638bfdd376380285923209d7cf13c4f49ff0ae6/26.1-rc-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8c7c41150ec2c5826ca4e68ba9912679e5b27e52/26.1-rc-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-pre-3",
             "releaseTime": "2026-03-17T13:37:33+00:00",
-            "sha1": "2663a1a3707ab5f5fda7ef87d8b8965e4c142360",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "86a1f716bbd521672e9829fab45fbc2a9793d05a",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2663a1a3707ab5f5fda7ef87d8b8965e4c142360/26.1-pre-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/86a1f716bbd521672e9829fab45fbc2a9793d05a/26.1-pre-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-pre-2",
             "releaseTime": "2026-03-13T12:55:35+00:00",
-            "sha1": "2469822c57bddb1a6ca984773732d8a6d8d6e775",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "7f35b74168e95c4b8a94dbae8862a3dcf590f375",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2469822c57bddb1a6ca984773732d8a6d8d6e775/26.1-pre-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7f35b74168e95c4b8a94dbae8862a3dcf590f375/26.1-pre-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-pre-1",
             "releaseTime": "2026-03-10T13:00:38+00:00",
-            "sha1": "819f26ea3c5e6c920d967077875c98d16e614685",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "04022ec3f71488033eb173f45aafaab5faa8b0b8",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/819f26ea3c5e6c920d967077875c98d16e614685/26.1-pre-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/04022ec3f71488033eb173f45aafaab5faa8b0b8/26.1-pre-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-11",
             "releaseTime": "2026-03-03T13:01:51+00:00",
-            "sha1": "1c85eb5d9e0f390487c3cf358250fde4568b36cd",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "bc859c99013574d1b351488e08a30aa20a042506",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/1c85eb5d9e0f390487c3cf358250fde4568b36cd/26.1-snapshot-11.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bc859c99013574d1b351488e08a30aa20a042506/26.1-snapshot-11.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-10",
             "releaseTime": "2026-02-24T13:03:38+00:00",
-            "sha1": "8804d501ec873d172f1190bd7725e8e0578e41ab",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "bebb35c5a4de38dc985ae952b45ac4a61e1b9124",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8804d501ec873d172f1190bd7725e8e0578e41ab/26.1-snapshot-10.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bebb35c5a4de38dc985ae952b45ac4a61e1b9124/26.1-snapshot-10.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-9",
             "releaseTime": "2026-02-18T10:13:30+00:00",
-            "sha1": "3eb521219d617478291ddfe8cba77abd6687fec7",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "706fd2544694234ea7b80517321665308515c949",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3eb521219d617478291ddfe8cba77abd6687fec7/26.1-snapshot-9.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/706fd2544694234ea7b80517321665308515c949/26.1-snapshot-9.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-8",
             "releaseTime": "2026-02-17T12:42:24+00:00",
-            "sha1": "a02941fa488bc76b38aed12ad6258b1f68142f49",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "42f9293a98b2bfd16e26381758f6d781930d1c72",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a02941fa488bc76b38aed12ad6258b1f68142f49/26.1-snapshot-8.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/42f9293a98b2bfd16e26381758f6d781930d1c72/26.1-snapshot-8.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-7",
             "releaseTime": "2026-02-11T09:25:36+00:00",
-            "sha1": "f123ff32aec62464062a0ab15b0d08272184bed1",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "76b3b3b94938f39ae57e7ea59cd4e5e63eb47006",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f123ff32aec62464062a0ab15b0d08272184bed1/26.1-snapshot-7.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/76b3b3b94938f39ae57e7ea59cd4e5e63eb47006/26.1-snapshot-7.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-6",
             "releaseTime": "2026-02-03T12:46:52+00:00",
-            "sha1": "b2134fe7ae9027d89ca1e831d9213cf12471520c",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "d79f182fab748f2f8477edf789f397db7f371e4c",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b2134fe7ae9027d89ca1e831d9213cf12471520c/26.1-snapshot-6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d79f182fab748f2f8477edf789f397db7f371e4c/26.1-snapshot-6.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-5",
             "releaseTime": "2026-01-27T13:01:17+00:00",
-            "sha1": "b92fb5df529ad41b6ee168ec430685ef6dfafcf8",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "5014ab49d867cf62c3fbd57be8e8b9a84be17428",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b92fb5df529ad41b6ee168ec430685ef6dfafcf8/26.1-snapshot-5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5014ab49d867cf62c3fbd57be8e8b9a84be17428/26.1-snapshot-5.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-4",
             "releaseTime": "2026-01-20T14:15:37+00:00",
-            "sha1": "6d220b4324b6f715994302f6bbfe00605824027d",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "eae28cb1ff78c7140f9df3b9d5804ff3e9dd2201",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6d220b4324b6f715994302f6bbfe00605824027d/26.1-snapshot-4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/eae28cb1ff78c7140f9df3b9d5804ff3e9dd2201/26.1-snapshot-4.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-3",
             "releaseTime": "2026-01-13T12:47:34+00:00",
-            "sha1": "a7795cdea7753d9262479a287cb9c2b4cc6d1b1c",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "7254f70c84bac34c27e4d876c895d5384e87fe96",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a7795cdea7753d9262479a287cb9c2b4cc6d1b1c/26.1-snapshot-3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7254f70c84bac34c27e4d876c895d5384e87fe96/26.1-snapshot-3.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-2",
             "releaseTime": "2026-01-07T12:38:03+00:00",
-            "sha1": "90e3321a1d060cb55ec195262d96282232f02676",
-            "time": "2026-12-16T06:54:57+00:00",
+            "sha1": "f6e1641c413575ccb7d071a0ea94fa0abaaa9f92",
+            "time": "2026-12-17T06:56:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/90e3321a1d060cb55ec195262d96282232f02676/26.1-snapshot-2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f6e1641c413575ccb7d071a0ea94fa0abaaa9f92/26.1-snapshot-2.json"
         },
         {
             "complianceLevel": 1,
             "id": "26.1-snapshot-1",
             "releaseTime": "2025-12-16T12:42:29+00:00",
-            "sha1": "fdaa293cf51e149dd80e39f5d6a5f49a1b097416",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "b4db6671e6880816a1b0e908d5deac71e88b59b6",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/fdaa293cf51e149dd80e39f5d6a5f49a1b097416/26.1-snapshot-1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b4db6671e6880816a1b0e908d5deac71e88b59b6/26.1-snapshot-1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11",
             "releaseTime": "2025-12-09T12:23:30+00:00",
-            "sha1": "887a5fdc8c9725fba84b94b474302720509ad814",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "4d5135cf09ae5cffc9af649d7a5ab24934ebca7b",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/887a5fdc8c9725fba84b94b474302720509ad814/1.21.11.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/4d5135cf09ae5cffc9af649d7a5ab24934ebca7b/1.21.11.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-rc3",
             "releaseTime": "2025-12-08T13:17:37+00:00",
-            "sha1": "e459caa30048b828ebefc46aa72f189212ca4902",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "e496a1977d21b39be4cf49b24b945884fc4b1b0e",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e459caa30048b828ebefc46aa72f189212ca4902/1.21.11-rc3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e496a1977d21b39be4cf49b24b945884fc4b1b0e/1.21.11-rc3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-rc2",
             "releaseTime": "2025-12-05T11:14:20+00:00",
-            "sha1": "bc5dd5a821af8071995ab33876d7ff9040b85bdf",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "61b6a1d02450a9de9d6a8caf0ccead411230339c",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/bc5dd5a821af8071995ab33876d7ff9040b85bdf/1.21.11-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/61b6a1d02450a9de9d6a8caf0ccead411230339c/1.21.11-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-rc1",
             "releaseTime": "2025-12-04T15:20:43+00:00",
-            "sha1": "605b9b468c8a2b5d2dbae08c25a22c67d4c0a1d4",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "dda434eab657d850c0f7e5b37482b55b9e4ed5e8",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/605b9b468c8a2b5d2dbae08c25a22c67d4c0a1d4/1.21.11-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/dda434eab657d850c0f7e5b37482b55b9e4ed5e8/1.21.11-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-pre5",
             "releaseTime": "2025-12-03T13:14:25+00:00",
-            "sha1": "9977da37b87cd99bfe313cb0c5288bc8e9552e97",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "986ab976f5884115a5c5db461c1f8307fe896df3",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9977da37b87cd99bfe313cb0c5288bc8e9552e97/1.21.11-pre5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/986ab976f5884115a5c5db461c1f8307fe896df3/1.21.11-pre5.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-pre4",
             "releaseTime": "2025-12-01T13:17:32+00:00",
-            "sha1": "3d72583b74fa0f171c83ec2aac63a0460f2fc1d5",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "cc2550f15c569e0b3aae06c89c713ada75def908",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3d72583b74fa0f171c83ec2aac63a0460f2fc1d5/1.21.11-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cc2550f15c569e0b3aae06c89c713ada75def908/1.21.11-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-pre3",
             "releaseTime": "2025-11-25T13:56:50+00:00",
-            "sha1": "e2b01ec0d3e6256eeaf9ae76425eaa1bf52c2a61",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "2ac1191690f0ba4ca8a7929d4c1ef528469b82e3",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e2b01ec0d3e6256eeaf9ae76425eaa1bf52c2a61/1.21.11-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2ac1191690f0ba4ca8a7929d4c1ef528469b82e3/1.21.11-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-pre2",
             "releaseTime": "2025-11-21T11:44:15+00:00",
-            "sha1": "514ded7937959f13c23c4ec22fc839d15d53cf46",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "4e73f80f024bf22e9cb428eea9afa287b5cd25a5",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/514ded7937959f13c23c4ec22fc839d15d53cf46/1.21.11-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/4e73f80f024bf22e9cb428eea9afa287b5cd25a5/1.21.11-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.11-pre1",
             "releaseTime": "2025-11-19T08:06:45+00:00",
-            "sha1": "a7ec612a4e38480dc4c3c3cf95c15cb9bd8f9535",
-            "time": "2026-12-16T06:53:55+00:00",
+            "sha1": "cc14bdc38df6277119fc12efe37f1755b3495efc",
+            "time": "2026-12-17T06:55:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a7ec612a4e38480dc4c3c3cf95c15cb9bd8f9535/1.21.11-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cc14bdc38df6277119fc12efe37f1755b3495efc/1.21.11-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w46a",
             "releaseTime": "2025-11-11T13:05:00+00:00",
-            "sha1": "6f83119ca070cd617218c015290d9f2902f054db",
-            "time": "2026-12-16T06:53:20+00:00",
+            "sha1": "d08896215d88a6fb2dc24d273fc23773b3068b63",
+            "time": "2026-12-17T06:55:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6f83119ca070cd617218c015290d9f2902f054db/25w46a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d08896215d88a6fb2dc24d273fc23773b3068b63/25w46a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w45a",
             "releaseTime": "2025-11-04T13:51:04+00:00",
-            "sha1": "2d9a05bd51e84736b4949ccaa41f60cfdc411c4f",
-            "time": "2026-12-16T06:53:20+00:00",
+            "sha1": "815721fa8d50409293145e295bf4f49d90acc014",
+            "time": "2026-12-17T06:55:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2d9a05bd51e84736b4949ccaa41f60cfdc411c4f/25w45a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/815721fa8d50409293145e295bf4f49d90acc014/25w45a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w44a",
             "releaseTime": "2025-10-28T14:02:28+00:00",
-            "sha1": "6ed8b8696a82b2f0295e0119731d3bb39187b8fa",
-            "time": "2026-12-16T06:53:20+00:00",
+            "sha1": "8ea8cf7e7ad813ae57a699f05e98a4d22bd15573",
+            "time": "2026-12-17T06:55:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6ed8b8696a82b2f0295e0119731d3bb39187b8fa/25w44a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8ea8cf7e7ad813ae57a699f05e98a4d22bd15573/25w44a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w43a",
             "releaseTime": "2025-10-21T11:38:51+00:00",
-            "sha1": "3ea85ebedd4bf2dc6707719dd4b720d6f88f9002",
-            "time": "2026-12-16T06:53:20+00:00",
+            "sha1": "002ed26c681d36b22dc1c6981cb85a43d0a3096c",
+            "time": "2026-12-17T06:55:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3ea85ebedd4bf2dc6707719dd4b720d6f88f9002/25w43a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/002ed26c681d36b22dc1c6981cb85a43d0a3096c/25w43a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w42a",
             "releaseTime": "2025-10-14T12:48:10+00:00",
-            "sha1": "6a6f6011c387ca5f67de4c325f1faef91e822af2",
-            "time": "2026-12-16T06:53:20+00:00",
+            "sha1": "7ab7fbc9304dbee7863be39f069a6d139558930d",
+            "time": "2026-12-17T06:55:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6a6f6011c387ca5f67de4c325f1faef91e822af2/25w42a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7ab7fbc9304dbee7863be39f069a6d139558930d/25w42a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w41a",
             "releaseTime": "2025-10-09T13:41:35+00:00",
-            "sha1": "acb2fa737c4d092b3aa5b12fe5bd44d9db453366",
-            "time": "2026-12-16T06:53:20+00:00",
+            "sha1": "42271da7e483cb67c7329b8b6d7a1fd1a83ab06d",
+            "time": "2026-12-17T06:55:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/acb2fa737c4d092b3aa5b12fe5bd44d9db453366/25w41a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/42271da7e483cb67c7329b8b6d7a1fd1a83ab06d/25w41a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.10",
             "releaseTime": "2025-10-07T09:17:23+00:00",
-            "sha1": "28baad3763bb84a4d3da3a22a753b503cf5e1428",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "880d8898ca486746e727c46b49f596efe63eb62f",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/28baad3763bb84a4d3da3a22a753b503cf5e1428/1.21.10.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/880d8898ca486746e727c46b49f596efe63eb62f/1.21.10.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.10-rc1",
             "releaseTime": "2025-10-02T12:09:16+00:00",
-            "sha1": "540f346d0761dd6e030c9bb6c701d9fe218eea84",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "5f48e63d2e711d95827770106ba0d305dc9c744d",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/540f346d0761dd6e030c9bb6c701d9fe218eea84/1.21.10-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5f48e63d2e711d95827770106ba0d305dc9c744d/1.21.10-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.9",
             "releaseTime": "2025-09-30T11:58:43+00:00",
-            "sha1": "185c49eeb207c2a5c037254df2070c3936a4f8d8",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "e69b4a13479b9b0bb2710357bca3904d2a0453b4",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/185c49eeb207c2a5c037254df2070c3936a4f8d8/1.21.9.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e69b4a13479b9b0bb2710357bca3904d2a0453b4/1.21.9.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.9-rc1",
             "releaseTime": "2025-09-25T13:01:28+00:00",
-            "sha1": "527b014398cbb4edb6e8b4cc1e2a81c0c69cc7e8",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "96649005595f214aa7ee32f35706fa12c51b8dc8",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/527b014398cbb4edb6e8b4cc1e2a81c0c69cc7e8/1.21.9-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/96649005595f214aa7ee32f35706fa12c51b8dc8/1.21.9-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.9-pre4",
             "releaseTime": "2025-09-23T14:58:08+00:00",
-            "sha1": "c5f3f4f400763694014276552fd21469076f946c",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "df125d2e35f9bce76e3d573021e655affc61f7fd",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c5f3f4f400763694014276552fd21469076f946c/1.21.9-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/df125d2e35f9bce76e3d573021e655affc61f7fd/1.21.9-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.9-pre3",
             "releaseTime": "2025-09-22T12:57:35+00:00",
-            "sha1": "86026a8103954106815bbe52f1edb3803fe55722",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "12200e4c5d37da41a6e79d013d31a6583309dbad",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/86026a8103954106815bbe52f1edb3803fe55722/1.21.9-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/12200e4c5d37da41a6e79d013d31a6583309dbad/1.21.9-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.9-pre2",
             "releaseTime": "2025-09-19T09:48:58+00:00",
-            "sha1": "cc756d407807866d64fabbe45c2ba4679ae4b342",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "c4d0f3ac844b5f9c45caee09497f195b2e031b88",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/cc756d407807866d64fabbe45c2ba4679ae4b342/1.21.9-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c4d0f3ac844b5f9c45caee09497f195b2e031b88/1.21.9-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.9-pre1",
             "releaseTime": "2025-09-16T12:10:12+00:00",
-            "sha1": "f49898321f3fae674ea4321311909b4173015269",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "520167909820dd225453bf6c2e0cd77ad08cb652",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f49898321f3fae674ea4321311909b4173015269/1.21.9-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/520167909820dd225453bf6c2e0cd77ad08cb652/1.21.9-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w37a",
             "releaseTime": "2025-09-09T13:24:21+00:00",
-            "sha1": "494a1c1c0f5b28f6014cc98939c2d72bd3d5b32d",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "2975b03958c3fc1e576351ef7bbfdeb58bfbbfaf",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/494a1c1c0f5b28f6014cc98939c2d72bd3d5b32d/25w37a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2975b03958c3fc1e576351ef7bbfdeb58bfbbfaf/25w37a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w36b",
             "releaseTime": "2025-09-02T15:47:32+00:00",
-            "sha1": "20334789c7d35f4e61f4dd802c750de33dd50e98",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "372bc626e5ead9ecaf948535327c329c466be813",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/20334789c7d35f4e61f4dd802c750de33dd50e98/25w36b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/372bc626e5ead9ecaf948535327c329c466be813/25w36b.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w36a",
             "releaseTime": "2025-09-02T11:48:30+00:00",
-            "sha1": "7fe734f75b73d64d0718c48baba2e841505c934d",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "818359b6e30e99a78af0fd6830f4b9300d7581e6",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7fe734f75b73d64d0718c48baba2e841505c934d/25w36a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/818359b6e30e99a78af0fd6830f4b9300d7581e6/25w36a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w35a",
             "releaseTime": "2025-08-26T11:51:22+00:00",
-            "sha1": "099d5ae32f60e178f280d990c57374a73a7f40db",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "1ef4268626471a62da2812cec34ec32ac3acc0eb",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/099d5ae32f60e178f280d990c57374a73a7f40db/25w35a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/1ef4268626471a62da2812cec34ec32ac3acc0eb/25w35a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w34b",
             "releaseTime": "2025-08-19T15:02:29+00:00",
-            "sha1": "550ed13103df2ad030f0c9f539cd07a26ae92c7c",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "9cafa8f1ab05fae5c9951356d8970053ed7f09ed",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/550ed13103df2ad030f0c9f539cd07a26ae92c7c/25w34b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9cafa8f1ab05fae5c9951356d8970053ed7f09ed/25w34b.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w34a",
             "releaseTime": "2025-08-19T12:09:50+00:00",
-            "sha1": "6b2fb0970f9b677e633e80c285da884a314a407b",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "7741775c49c1b496baac454396774597d2b3a001",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6b2fb0970f9b677e633e80c285da884a314a407b/25w34a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7741775c49c1b496baac454396774597d2b3a001/25w34a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w33a",
             "releaseTime": "2025-08-12T11:45:24+00:00",
-            "sha1": "7fcad5e07dcc727f1b8b3600fd05ba554fe27348",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "aac905d7237372fa520398b8beb6e7f275498389",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7fcad5e07dcc727f1b8b3600fd05ba554fe27348/25w33a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/aac905d7237372fa520398b8beb6e7f275498389/25w33a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w32a",
             "releaseTime": "2025-08-05T12:21:45+00:00",
-            "sha1": "5efb4d8c80010ab7e6a2eccd318e6360bbb2084a",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "320ed9a288a9e0ea39f3a7d0c26d86722e536537",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5efb4d8c80010ab7e6a2eccd318e6360bbb2084a/25w32a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/320ed9a288a9e0ea39f3a7d0c26d86722e536537/25w32a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w31a",
             "releaseTime": "2025-07-29T11:29:33+00:00",
-            "sha1": "b16ae849fa182ba155f0328cd23530eb1e45f47a",
-            "time": "2026-12-16T06:52:47+00:00",
+            "sha1": "5a376ccc5ffea9a886c3c44318feff99ab358566",
+            "time": "2026-12-17T06:54:21+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b16ae849fa182ba155f0328cd23530eb1e45f47a/25w31a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5a376ccc5ffea9a886c3c44318feff99ab358566/25w31a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.8",
             "releaseTime": "2025-07-17T12:04:02+00:00",
-            "sha1": "cdcbf40bca55683dac993111d28f8e9d5f703323",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "80d62686a577c7f19fe0dc2abce2cbcea524d774",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/cdcbf40bca55683dac993111d28f8e9d5f703323/1.21.8.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/80d62686a577c7f19fe0dc2abce2cbcea524d774/1.21.8.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.8-rc1",
             "releaseTime": "2025-07-15T13:42:50+00:00",
-            "sha1": "154bd6a4ae5244906b9e7e7f66a19c8e01029a9b",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "7cb14c015012eda43ca74f7608667ac6cf020d39",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/154bd6a4ae5244906b9e7e7f66a19c8e01029a9b/1.21.8-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7cb14c015012eda43ca74f7608667ac6cf020d39/1.21.8-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.7",
             "releaseTime": "2025-06-30T09:32:16+00:00",
-            "sha1": "b56f154235f9217e1081620fe6e83fac7f111963",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "aa544a8f7520fc3b613a39500d5480dfa8518121",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/b56f154235f9217e1081620fe6e83fac7f111963/1.21.7.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/aa544a8f7520fc3b613a39500d5480dfa8518121/1.21.7.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.7-rc2",
             "releaseTime": "2025-06-26T13:59:20+00:00",
-            "sha1": "8a893a3aa4cce6b4b31944c64ea21ec00a725b23",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "c22906461275ddbcc60fecf7feee675855c39c4e",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8a893a3aa4cce6b4b31944c64ea21ec00a725b23/1.21.7-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c22906461275ddbcc60fecf7feee675855c39c4e/1.21.7-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.7-rc1",
             "releaseTime": "2025-06-25T12:41:59+00:00",
-            "sha1": "b128daae02406cc2acb025123b9f47929e48088a",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "acaf5248f1ccbcb2242a93a10da6e4212ffe96ad",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b128daae02406cc2acb025123b9f47929e48088a/1.21.7-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/acaf5248f1ccbcb2242a93a10da6e4212ffe96ad/1.21.7-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.6",
             "releaseTime": "2025-06-17T11:10:28+00:00",
-            "sha1": "e552ad1736ab22bbc2ae5e11ad57c08a2773afba",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "78654646b16b16b56442330be734f9e9b513e584",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/e552ad1736ab22bbc2ae5e11ad57c08a2773afba/1.21.6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/78654646b16b16b56442330be734f9e9b513e584/1.21.6.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.6-rc1",
             "releaseTime": "2025-06-12T12:04:37+00:00",
-            "sha1": "01a2c8ade638f7844ff5c3a38b00097b419e62d6",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "bd16bc051dcde12339f5c6481991b51190346871",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/01a2c8ade638f7844ff5c3a38b00097b419e62d6/1.21.6-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bd16bc051dcde12339f5c6481991b51190346871/1.21.6-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.6-pre4",
             "releaseTime": "2025-06-10T12:22:36+00:00",
-            "sha1": "498d1be925c15ffd60cc8b2cda53cf41d3b02d1e",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "b594f83ff2883317d7aeb5969e0bf267a03811f0",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/498d1be925c15ffd60cc8b2cda53cf41d3b02d1e/1.21.6-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b594f83ff2883317d7aeb5969e0bf267a03811f0/1.21.6-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.6-pre3",
             "releaseTime": "2025-06-04T13:33:25+00:00",
-            "sha1": "b08663bd42d06a0ff45d46504397c6a63d096749",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "bb492ed6f0dcd3ee22b296fb3871fe218b0f61c2",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b08663bd42d06a0ff45d46504397c6a63d096749/1.21.6-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bb492ed6f0dcd3ee22b296fb3871fe218b0f61c2/1.21.6-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.6-pre2",
             "releaseTime": "2025-06-02T13:40:47+00:00",
-            "sha1": "36b88db7bafbaf43a72da37dda12728904a7fad3",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "972c9b6c820b34c6ac26a6e433897944a0c0add7",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/36b88db7bafbaf43a72da37dda12728904a7fad3/1.21.6-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/972c9b6c820b34c6ac26a6e433897944a0c0add7/1.21.6-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.6-pre1",
             "releaseTime": "2025-05-28T09:34:04+00:00",
-            "sha1": "c15aa31f4b981900553f80789410b5af57de5f4f",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "59936157bb4c527b7fdddaf0ad981c645f19d69d",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c15aa31f4b981900553f80789410b5af57de5f4f/1.21.6-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/59936157bb4c527b7fdddaf0ad981c645f19d69d/1.21.6-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w21a",
             "releaseTime": "2025-05-20T12:09:09+00:00",
-            "sha1": "a7174eabc664da860d9b30cccc5e2a030f91c1a7",
-            "time": "2026-12-16T06:52:14+00:00",
+            "sha1": "d87e25a461997e6f5cb532a88997842a43a06844",
+            "time": "2026-12-17T06:53:43+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a7174eabc664da860d9b30cccc5e2a030f91c1a7/25w21a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d87e25a461997e6f5cb532a88997842a43a06844/25w21a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w20a",
             "releaseTime": "2025-05-13T11:46:28+00:00",
-            "sha1": "a5681ffb1bbcd41425e07d4a9735d10be8ab8b23",
-            "time": "2026-12-16T06:51:42+00:00",
+            "sha1": "9ede043f4adc02d216e4e9ba92a59f0cea04eb42",
+            "time": "2026-12-17T06:53:06+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a5681ffb1bbcd41425e07d4a9735d10be8ab8b23/25w20a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9ede043f4adc02d216e4e9ba92a59f0cea04eb42/25w20a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w19a",
             "releaseTime": "2025-05-06T12:57:57+00:00",
-            "sha1": "002a53fcae92f5f5871ad429669ac81833bd423a",
-            "time": "2026-12-16T06:51:42+00:00",
+            "sha1": "f8ece695ff6253e355f3236f37e4e17e10ae877d",
+            "time": "2026-12-17T06:53:06+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/002a53fcae92f5f5871ad429669ac81833bd423a/25w19a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f8ece695ff6253e355f3236f37e4e17e10ae877d/25w19a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w18a",
             "releaseTime": "2025-04-29T12:21:01+00:00",
-            "sha1": "2fe77846cb2497d8e0cdf1b7115ef8ddfe9beebe",
-            "time": "2026-12-16T06:51:42+00:00",
+            "sha1": "67eb6867bb9199f0d1bfec27d8e9d3eee79def64",
+            "time": "2026-12-17T06:53:06+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2fe77846cb2497d8e0cdf1b7115ef8ddfe9beebe/25w18a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/67eb6867bb9199f0d1bfec27d8e9d3eee79def64/25w18a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w17a",
             "releaseTime": "2025-04-22T12:51:30+00:00",
-            "sha1": "c652fcc89482f12a6f34adaf88780a0aa01e7be4",
-            "time": "2026-12-16T06:51:42+00:00",
+            "sha1": "0386861e7233a966e5bc429babd17c1e52e8b000",
+            "time": "2026-12-17T06:53:06+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c652fcc89482f12a6f34adaf88780a0aa01e7be4/25w17a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0386861e7233a966e5bc429babd17c1e52e8b000/25w17a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w16a",
             "releaseTime": "2025-04-15T12:01:58+00:00",
-            "sha1": "72dd695c0a7015c7a515924c24a437e14b714472",
-            "time": "2026-12-16T06:51:42+00:00",
+            "sha1": "83ceb979646b0fafe4c5b3d817602f0335b5a85f",
+            "time": "2026-12-17T06:53:06+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/72dd695c0a7015c7a515924c24a437e14b714472/25w16a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/83ceb979646b0fafe4c5b3d817602f0335b5a85f/25w16a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w15a",
             "releaseTime": "2025-04-08T12:16:59+00:00",
-            "sha1": "5726a95459dc120321826ebbc883dce3b9e3af96",
-            "time": "2026-12-16T06:51:42+00:00",
+            "sha1": "96e336dd65141e6438dba340a47d632177475de5",
+            "time": "2026-12-17T06:53:06+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5726a95459dc120321826ebbc883dce3b9e3af96/25w15a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/96e336dd65141e6438dba340a47d632177475de5/25w15a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w14craftmine",
             "releaseTime": "2025-04-01T15:50:09+00:00",
-            "sha1": "644bf0fffe8b089a613ddff284f49d088d18dc94",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "f930f52ab2c6b0d68ddeddc743dc2e09f7de8a06",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/644bf0fffe8b089a613ddff284f49d088d18dc94/25w14craftmine.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f930f52ab2c6b0d68ddeddc743dc2e09f7de8a06/25w14craftmine.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.5",
             "releaseTime": "2025-03-25T12:14:58+00:00",
-            "sha1": "c44dc29c956619f5afc507f8d6e5f4409ebb74f8",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "cbed808d267492ef7afb8a2576640c9f4ea317db",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/c44dc29c956619f5afc507f8d6e5f4409ebb74f8/1.21.5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cbed808d267492ef7afb8a2576640c9f4ea317db/1.21.5.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.5-rc2",
             "releaseTime": "2025-03-24T13:07:03+00:00",
-            "sha1": "dbfa212ecd697a041f74723bce2fedce569135b0",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "3eb6063d1b61814552af23b7bebb60883fc519c7",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/dbfa212ecd697a041f74723bce2fedce569135b0/1.21.5-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/3eb6063d1b61814552af23b7bebb60883fc519c7/1.21.5-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.5-rc1",
             "releaseTime": "2025-03-20T13:45:48+00:00",
-            "sha1": "21ecf7d86f09874bfdc77fb7177105083890378a",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "8848a38714789165205b355f9fa6cc43450aedb0",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/21ecf7d86f09874bfdc77fb7177105083890378a/1.21.5-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8848a38714789165205b355f9fa6cc43450aedb0/1.21.5-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.5-pre3",
             "releaseTime": "2025-03-18T13:58:30+00:00",
-            "sha1": "9deaea40a442bb4552226530a1f00c79e5ba1b6e",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "0f1468729d22ec84e11125cbc12332f80cf5bea4",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9deaea40a442bb4552226530a1f00c79e5ba1b6e/1.21.5-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0f1468729d22ec84e11125cbc12332f80cf5bea4/1.21.5-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.5-pre2",
             "releaseTime": "2025-03-12T12:36:02+00:00",
-            "sha1": "ad7c8d7f7dc4d893df98fef904bc7de93c704923",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "549b91d6c1d87488724e59cf96bd4d3384f3c59b",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ad7c8d7f7dc4d893df98fef904bc7de93c704923/1.21.5-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/549b91d6c1d87488724e59cf96bd4d3384f3c59b/1.21.5-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.5-pre1",
             "releaseTime": "2025-03-11T12:49:44+00:00",
-            "sha1": "7feaec15bc7289b5e0377a756e65043cb77f921c",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "e4ae79ec5803933d173e8290ce614d6fd7e40e2b",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7feaec15bc7289b5e0377a756e65043cb77f921c/1.21.5-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e4ae79ec5803933d173e8290ce614d6fd7e40e2b/1.21.5-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w10a",
             "releaseTime": "2025-03-05T13:11:13+00:00",
-            "sha1": "8ac84210716f3690c9509cf0ab7f43363c4ad432",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "133f94f8c0de252683319275b88ab9df5b529580",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8ac84210716f3690c9509cf0ab7f43363c4ad432/25w10a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/133f94f8c0de252683319275b88ab9df5b529580/25w10a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w09b",
             "releaseTime": "2025-02-27T11:07:08+00:00",
-            "sha1": "11688e8a0a9e313739f435e16cc2646543ec988c",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "ab40eb1c99d591dc0bf26bd10cf8459e5def7f33",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/11688e8a0a9e313739f435e16cc2646543ec988c/25w09b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ab40eb1c99d591dc0bf26bd10cf8459e5def7f33/25w09b.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w09a",
             "releaseTime": "2025-02-26T15:16:02+00:00",
-            "sha1": "6ac42054995710dd52bd3ff805d08b80b5722ce4",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "c7d621fa259165259b49b57283191bc903f8e209",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/6ac42054995710dd52bd3ff805d08b80b5722ce4/25w09a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c7d621fa259165259b49b57283191bc903f8e209/25w09a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w08a",
             "releaseTime": "2025-02-19T13:41:43+00:00",
-            "sha1": "3a049c2326c4c2b023b822fab3af889b41c6e78b",
-            "time": "2026-12-16T06:51:10+00:00",
+            "sha1": "6947426d9088b162f939878179a9c74d22f17c81",
+            "time": "2026-12-17T06:52:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3a049c2326c4c2b023b822fab3af889b41c6e78b/25w08a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/6947426d9088b162f939878179a9c74d22f17c81/25w08a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w07a",
             "releaseTime": "2025-02-13T12:55:37+00:00",
-            "sha1": "9208d2870d77dc9f5381c544dd7057325240ea71",
-            "time": "2026-12-16T06:50:39+00:00",
+            "sha1": "9823f4046d316fe29395be03e123a369fe600bc8",
+            "time": "2026-12-17T06:51:52+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9208d2870d77dc9f5381c544dd7057325240ea71/25w07a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9823f4046d316fe29395be03e123a369fe600bc8/25w07a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w06a",
             "releaseTime": "2025-02-05T12:41:17+00:00",
-            "sha1": "4043289aeb4ec6257bee84ba3179d7128739bd34",
-            "time": "2026-12-16T06:50:39+00:00",
+            "sha1": "e26a92b643c7c37c0d1f3a5c0c1bfd88af3d21cd",
+            "time": "2026-12-17T06:51:52+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4043289aeb4ec6257bee84ba3179d7128739bd34/25w06a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e26a92b643c7c37c0d1f3a5c0c1bfd88af3d21cd/25w06a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w05a",
             "releaseTime": "2025-01-29T14:03:54+00:00",
-            "sha1": "e254caa9b38965514fc0f601adebc3aca30c20b1",
-            "time": "2026-12-16T06:50:08+00:00",
+            "sha1": "27ec0589d2cd903703d0ba1117af27b8fefb3ed9",
+            "time": "2026-12-17T06:51:16+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e254caa9b38965514fc0f601adebc3aca30c20b1/25w05a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/27ec0589d2cd903703d0ba1117af27b8fefb3ed9/25w05a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w04a",
             "releaseTime": "2025-01-22T13:14:44+00:00",
-            "sha1": "e37683c6732de073292fac376543116369e62b78",
-            "time": "2026-12-16T06:49:38+00:00",
+            "sha1": "b89937444406cf2ec94c6f013147935714ad8ca7",
+            "time": "2026-12-17T06:50:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e37683c6732de073292fac376543116369e62b78/25w04a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b89937444406cf2ec94c6f013147935714ad8ca7/25w04a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w03a",
             "releaseTime": "2025-01-15T14:28:04+00:00",
-            "sha1": "4f3a6c069c3547842fc48fa4f161c649c7e87809",
-            "time": "2026-12-16T06:49:38+00:00",
+            "sha1": "19badb3866f70393f4dbc617d73db7a2172d8706",
+            "time": "2026-12-17T06:50:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4f3a6c069c3547842fc48fa4f161c649c7e87809/25w03a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/19badb3866f70393f4dbc617d73db7a2172d8706/25w03a.json"
         },
         {
             "complianceLevel": 1,
             "id": "25w02a",
             "releaseTime": "2025-01-08T13:42:18+00:00",
-            "sha1": "e46d064fc9f140cc9efd835109e7e2dceed2cba5",
-            "time": "2026-12-16T06:49:08+00:00",
+            "sha1": "cbe760ef7bb3939eed2d0b48a72d0bdffc6ae371",
+            "time": "2026-12-17T06:50:05+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e46d064fc9f140cc9efd835109e7e2dceed2cba5/25w02a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cbe760ef7bb3939eed2d0b48a72d0bdffc6ae371/25w02a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4",
             "releaseTime": "2024-12-03T10:12:57+00:00",
-            "sha1": "2958974f33d6ff67aa01a91ccf7a965d5339a3a1",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "a564ad80fc1a102f6a85be5e02489b972abc51f7",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/2958974f33d6ff67aa01a91ccf7a965d5339a3a1/1.21.4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a564ad80fc1a102f6a85be5e02489b972abc51f7/1.21.4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4-rc3",
             "releaseTime": "2024-11-29T17:02:53+00:00",
-            "sha1": "f47b963f83fce84c48d3a4caff6337130dc1e044",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "f70773c61e54af8e77bc0eee6e4cf3450177503a",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f47b963f83fce84c48d3a4caff6337130dc1e044/1.21.4-rc3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f70773c61e54af8e77bc0eee6e4cf3450177503a/1.21.4-rc3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4-rc2",
             "releaseTime": "2024-11-29T10:33:13+00:00",
-            "sha1": "2da53b44b677ff7542f5bb6ba63dfdc0c0b76435",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "7fd7437d3922b96cb23bd8251e72652da5c5406a",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2da53b44b677ff7542f5bb6ba63dfdc0c0b76435/1.21.4-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7fd7437d3922b96cb23bd8251e72652da5c5406a/1.21.4-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4-rc1",
             "releaseTime": "2024-11-28T10:19:01+00:00",
-            "sha1": "a16938e31f3a9fa81144c4f6d31c652387ccfa64",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "ca774f55aea6d2df116f2e5ccf9ea56634bf2e75",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a16938e31f3a9fa81144c4f6d31c652387ccfa64/1.21.4-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ca774f55aea6d2df116f2e5ccf9ea56634bf2e75/1.21.4-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4-pre3",
             "releaseTime": "2024-11-26T15:07:29+00:00",
-            "sha1": "406f78fe20b867ed85382456a1164d829a0e0328",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "68f02b5c8a6ff066deea414211a02387374817f1",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/406f78fe20b867ed85382456a1164d829a0e0328/1.21.4-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/68f02b5c8a6ff066deea414211a02387374817f1/1.21.4-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4-pre2",
             "releaseTime": "2024-11-25T13:18:35+00:00",
-            "sha1": "5bec9bbcf9fb3de8c5204ee0a47a619575e542bb",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "1802629b1bcd20d15cd31d074116542d2a5b3456",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5bec9bbcf9fb3de8c5204ee0a47a619575e542bb/1.21.4-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/1802629b1bcd20d15cd31d074116542d2a5b3456/1.21.4-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.4-pre1",
             "releaseTime": "2024-11-20T13:45:00+00:00",
-            "sha1": "8d35058af2dfc12ce7bb052e5576b608c521c070",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "ad3d207e6299e9e2fa75bf68099121feb3774d9f",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8d35058af2dfc12ce7bb052e5576b608c521c070/1.21.4-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ad3d207e6299e9e2fa75bf68099121feb3774d9f/1.21.4-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w46a",
             "releaseTime": "2024-11-13T13:12:38+00:00",
-            "sha1": "93fde2057fc0b8d51aef3547bcb210adcc9d5706",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "7b73f8ccad183fff00cb7fa9ab6d3e7b12f68fd6",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/93fde2057fc0b8d51aef3547bcb210adcc9d5706/24w46a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7b73f8ccad183fff00cb7fa9ab6d3e7b12f68fd6/24w46a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w45a",
             "releaseTime": "2024-11-06T13:31:58+00:00",
-            "sha1": "b1c1866621ec0ec36992ce8a44bfeef910f108b7",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "27db2331285a57557dc962e140b1b917d7ff7575",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b1c1866621ec0ec36992ce8a44bfeef910f108b7/24w45a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/27db2331285a57557dc962e140b1b917d7ff7575/24w45a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w44a",
             "releaseTime": "2024-10-30T12:53:55+00:00",
-            "sha1": "039bdfe10897171ecf88caa5f0b3611ef5000d37",
-            "time": "2026-12-16T06:48:12+00:00",
+            "sha1": "39a48686b27337aa0d0113362c47de96078e0d48",
+            "time": "2026-12-17T06:48:58+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/039bdfe10897171ecf88caa5f0b3611ef5000d37/24w44a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/39a48686b27337aa0d0113362c47de96078e0d48/24w44a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.3",
             "releaseTime": "2024-10-23T12:28:15+00:00",
-            "sha1": "3be5eeecc9ae4c8c978cf64e417d6db42801ea50",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "2f218380f28c57d2461009fad1ec2c69c8c50786",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/3be5eeecc9ae4c8c978cf64e417d6db42801ea50/1.21.3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2f218380f28c57d2461009fad1ec2c69c8c50786/1.21.3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2",
             "releaseTime": "2024-10-22T09:58:55+00:00",
-            "sha1": "d84fb14fa4088845745c121a9a9d0cf19dc9013a",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "2ab5cd1c5d0fea567c46b75a08a3ea09c526d756",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/d84fb14fa4088845745c121a9a9d0cf19dc9013a/1.21.2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2ab5cd1c5d0fea567c46b75a08a3ea09c526d756/1.21.2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-rc2",
             "releaseTime": "2024-10-21T15:53:05+00:00",
-            "sha1": "8e5961d21f66127f0bd59cf5a688424b81f95981",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "ebade6479b047dec607389a74ca342aeba6daefc",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8e5961d21f66127f0bd59cf5a688424b81f95981/1.21.2-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ebade6479b047dec607389a74ca342aeba6daefc/1.21.2-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-rc1",
             "releaseTime": "2024-10-17T12:43:18+00:00",
-            "sha1": "a255f2e0eb6ea25b5db4f3810626b1bbca402669",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "7d21d435d0fe10cee38b04bcda626f11f38f3c20",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a255f2e0eb6ea25b5db4f3810626b1bbca402669/1.21.2-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7d21d435d0fe10cee38b04bcda626f11f38f3c20/1.21.2-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-pre5",
             "releaseTime": "2024-10-16T13:30:35+00:00",
-            "sha1": "5a28a62ee2274ada61419b01bfbe0c467b0c0e9f",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "082fc537f1a04590237360788e4592ff86735255",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/5a28a62ee2274ada61419b01bfbe0c467b0c0e9f/1.21.2-pre5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/082fc537f1a04590237360788e4592ff86735255/1.21.2-pre5.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-pre4",
             "releaseTime": "2024-10-15T11:59:11+00:00",
-            "sha1": "90a4edea6efeb9e57cc051057cab2de07696bdf2",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "c511eecd7036e3f0d40060375023935b1a282511",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/90a4edea6efeb9e57cc051057cab2de07696bdf2/1.21.2-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c511eecd7036e3f0d40060375023935b1a282511/1.21.2-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-pre3",
             "releaseTime": "2024-10-11T12:32:27+00:00",
-            "sha1": "43e15fc80180f45b326884bae043af4082c35a3b",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "a13529c6eb6104b01ad662b2f738c17b695405e8",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/43e15fc80180f45b326884bae043af4082c35a3b/1.21.2-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a13529c6eb6104b01ad662b2f738c17b695405e8/1.21.2-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-pre2",
             "releaseTime": "2024-10-10T12:59:14+00:00",
-            "sha1": "2d4b4649c122b270241b5b9217357c7b62a89e56",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "111de8cdec0eef5be8a44528d0b29a95f45cb9d2",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2d4b4649c122b270241b5b9217357c7b62a89e56/1.21.2-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/111de8cdec0eef5be8a44528d0b29a95f45cb9d2/1.21.2-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.2-pre1",
             "releaseTime": "2024-10-08T13:22:12+00:00",
-            "sha1": "be71e298775d2cc33252f28a540d49b1960b34c6",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "cbb204e8d34584dbce826d68ebc25f61bdf796c2",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/be71e298775d2cc33252f28a540d49b1960b34c6/1.21.2-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cbb204e8d34584dbce826d68ebc25f61bdf796c2/1.21.2-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w40a",
             "releaseTime": "2024-10-02T13:15:42+00:00",
-            "sha1": "062a01138e8f44c8d2e254d21f3d64248b9c4eab",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "fb3a161279966c58b426fd99f66b5a904cabd684",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/062a01138e8f44c8d2e254d21f3d64248b9c4eab/24w40a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/fb3a161279966c58b426fd99f66b5a904cabd684/24w40a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w39a",
             "releaseTime": "2024-09-25T13:08:41+00:00",
-            "sha1": "f5390c03ba3164c6759993b43d0a082fb299ae97",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "6918173f2f83d2f95bc391b39929eafbcf33363a",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f5390c03ba3164c6759993b43d0a082fb299ae97/24w39a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/6918173f2f83d2f95bc391b39929eafbcf33363a/24w39a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w38a",
             "releaseTime": "2024-09-18T12:32:07+00:00",
-            "sha1": "7daa89af27b3041691ac330897c186e4a66a0d19",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "ca26f6ea4467aa47e8e472bed2fac6678cf9ad98",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7daa89af27b3041691ac330897c186e4a66a0d19/24w38a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ca26f6ea4467aa47e8e472bed2fac6678cf9ad98/24w38a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w37a",
             "releaseTime": "2024-09-11T13:01:31+00:00",
-            "sha1": "e34f608522e937f86702195f20279bc70320622a",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "88d71c2f9056892c9d0cac1f40ed5c39ff969ad2",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e34f608522e937f86702195f20279bc70320622a/24w37a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/88d71c2f9056892c9d0cac1f40ed5c39ff969ad2/24w37a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w36a",
             "releaseTime": "2024-09-04T12:44:12+00:00",
-            "sha1": "20dabf338f16bd68adb684b4b5de7175963d05be",
-            "time": "2026-12-16T06:47:43+00:00",
+            "sha1": "ed0f34490eb25cecf60ef262bd1f579039106797",
+            "time": "2026-12-17T06:48:23+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/20dabf338f16bd68adb684b4b5de7175963d05be/24w36a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ed0f34490eb25cecf60ef262bd1f579039106797/24w36a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w35a",
             "releaseTime": "2024-08-28T12:25:10+00:00",
-            "sha1": "669c27bb1deb45fe397946e3d9d11d82fca3c26c",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "cee34f7001163163e8a5b29095ecfb56dcf304d9",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/669c27bb1deb45fe397946e3d9d11d82fca3c26c/24w35a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/cee34f7001163163e8a5b29095ecfb56dcf304d9/24w35a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w34a",
             "releaseTime": "2024-08-21T14:14:13+00:00",
-            "sha1": "cc78ac9623297d461977010b5f7a89ba16373936",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "51807fb88ca15cde05c0ba58f06a8608c8714f97",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/cc78ac9623297d461977010b5f7a89ba16373936/24w34a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/51807fb88ca15cde05c0ba58f06a8608c8714f97/24w34a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w33a",
             "releaseTime": "2024-08-15T12:39:34+00:00",
-            "sha1": "c21310feddfa5f8c5b187437b70d35a30c858b02",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "a2c8a374846eec6f9c5118c6492e808f4ce2f158",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c21310feddfa5f8c5b187437b70d35a30c858b02/24w33a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a2c8a374846eec6f9c5118c6492e808f4ce2f158/24w33a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.1",
             "releaseTime": "2024-08-08T12:24:45+00:00",
-            "sha1": "eafaa9495030e6a333c5e815cd0973fefc9fd849",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "467f556e32880aa59b8eb2d209e83d96202cf94a",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/eafaa9495030e6a333c5e815cd0973fefc9fd849/1.21.1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/467f556e32880aa59b8eb2d209e83d96202cf94a/1.21.1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21.1-rc1",
             "releaseTime": "2024-08-07T14:29:18+00:00",
-            "sha1": "d3eb7b17a0c585fac40cd276541b87c03e5cd62d",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "ca7902890108de949ab7843511390edf1af2dce8",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d3eb7b17a0c585fac40cd276541b87c03e5cd62d/1.21.1-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ca7902890108de949ab7843511390edf1af2dce8/1.21.1-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21",
             "releaseTime": "2024-06-13T08:24:03+00:00",
-            "sha1": "5aeef753c1373824fa51195c0e4674b1a477f24d",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "86927e7a30d7b83e1260d826090e7284a3fe509b",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/5aeef753c1373824fa51195c0e4674b1a477f24d/1.21.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/86927e7a30d7b83e1260d826090e7284a3fe509b/1.21.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21-rc1",
             "releaseTime": "2024-06-10T12:24:08+00:00",
-            "sha1": "253de17d03a538c160970c6bf3dbf4be6e29fc6f",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "e82633a8bd4436778d6e2f8f539e7f36d53f4368",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/253de17d03a538c160970c6bf3dbf4be6e29fc6f/1.21-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e82633a8bd4436778d6e2f8f539e7f36d53f4368/1.21-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21-pre4",
             "releaseTime": "2024-06-07T12:00:15+00:00",
-            "sha1": "9337e5ee90d95805b1b73fc687f7eae7ffbe9b4b",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "d9c53da7154d70cd9e35ee9d87ba66ba7bf05dba",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9337e5ee90d95805b1b73fc687f7eae7ffbe9b4b/1.21-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d9c53da7154d70cd9e35ee9d87ba66ba7bf05dba/1.21-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21-pre3",
             "releaseTime": "2024-06-05T08:51:44+00:00",
-            "sha1": "38f0765e05c9d5715a9c05b89f36c32df6b7c514",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "9e73bf6c306b5b985e9a384c43d03889fff2e6ea",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/38f0765e05c9d5715a9c05b89f36c32df6b7c514/1.21-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9e73bf6c306b5b985e9a384c43d03889fff2e6ea/1.21-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21-pre2",
             "releaseTime": "2024-05-31T12:44:56+00:00",
-            "sha1": "d4c48f707142fc0758cc8f709a62000fa2c9a9d4",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "aca375eff9b32b2a4a6ab17e47316dcbfa27aee8",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d4c48f707142fc0758cc8f709a62000fa2c9a9d4/1.21-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/aca375eff9b32b2a4a6ab17e47316dcbfa27aee8/1.21-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.21-pre1",
             "releaseTime": "2024-05-29T12:04:43+00:00",
-            "sha1": "79d61659ae9d07a666adfe2649bb95129af6f1cf",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "20183e25dad16d09b577b3837963cca953c59f1e",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/79d61659ae9d07a666adfe2649bb95129af6f1cf/1.21-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/20183e25dad16d09b577b3837963cca953c59f1e/1.21-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w21b",
             "releaseTime": "2024-05-22T16:25:41+00:00",
-            "sha1": "e443cbf3c0e2a7206575d80efa1bef9f87732c57",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "f93dd0012ee5f3a406ec4a28298ca606d0e52750",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e443cbf3c0e2a7206575d80efa1bef9f87732c57/24w21b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f93dd0012ee5f3a406ec4a28298ca606d0e52750/24w21b.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w21a",
             "releaseTime": "2024-05-22T14:18:26+00:00",
-            "sha1": "58d978909aeadff3ad612d69b4ea19fc8ea72d3d",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "67ef7341c0b9becb69c808388300f30c7222e8d8",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/58d978909aeadff3ad612d69b4ea19fc8ea72d3d/24w21a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/67ef7341c0b9becb69c808388300f30c7222e8d8/24w21a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w20a",
             "releaseTime": "2024-05-15T12:00:35+00:00",
-            "sha1": "16e693b1626c94081a91ffe4031e13dae8e4d8c2",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "eff7e6773b5c24d325502a5f322a657549a58bd4",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/16e693b1626c94081a91ffe4031e13dae8e4d8c2/24w20a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/eff7e6773b5c24d325502a5f322a657549a58bd4/24w20a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w19b",
             "releaseTime": "2024-05-10T14:32:42+00:00",
-            "sha1": "c88070f9f56510d57a7a927efb92eb3e56b18cd1",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "54417decf24d22fdd9daa0bcc95de140585198d8",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c88070f9f56510d57a7a927efb92eb3e56b18cd1/24w19b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/54417decf24d22fdd9daa0bcc95de140585198d8/24w19b.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w19a",
             "releaseTime": "2024-05-10T12:15:31+00:00",
-            "sha1": "254c133410bacfac68ece8af8a85e07b4ab5bbd5",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "f3ce0fb9be5899055a8925d1995615a52ab8b684",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/254c133410bacfac68ece8af8a85e07b4ab5bbd5/24w19a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f3ce0fb9be5899055a8925d1995615a52ab8b684/24w19a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w18a",
             "releaseTime": "2024-05-03T12:08:27+00:00",
-            "sha1": "927597bcce26b6dd504155076a8a73b6b97d5408",
-            "time": "2026-12-16T06:47:14+00:00",
+            "sha1": "b01f027a749e154a81d2393ef18dbb64ee378879",
+            "time": "2026-12-17T06:47:49+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/927597bcce26b6dd504155076a8a73b6b97d5408/24w18a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b01f027a749e154a81d2393ef18dbb64ee378879/24w18a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.6",
             "releaseTime": "2024-04-29T12:40:45+00:00",
-            "sha1": "1c3b7d53d04c597591869f06d3d446e762681ff7",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "2518df1b7e3054b24a09ccf8d22b2cdab74a42a5",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/1c3b7d53d04c597591869f06d3d446e762681ff7/1.20.6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2518df1b7e3054b24a09ccf8d22b2cdab74a42a5/1.20.6.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.6-rc1",
             "releaseTime": "2024-04-26T10:12:17+00:00",
-            "sha1": "ec301ca8a25f46a592b7a4a487cc674e59fd8130",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "2acccd5fc93743308c9098db3ccee63596924496",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ec301ca8a25f46a592b7a4a487cc674e59fd8130/1.20.6-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2acccd5fc93743308c9098db3ccee63596924496/1.20.6-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5",
             "releaseTime": "2024-04-23T11:54:12+00:00",
-            "sha1": "97592dc5b4d24c345d33e374c6e21fafec8305f1",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "c97aaef69318304215368fb33bc997d1c699df8c",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/97592dc5b4d24c345d33e374c6e21fafec8305f1/1.20.5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c97aaef69318304215368fb33bc997d1c699df8c/1.20.5.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-rc3",
             "releaseTime": "2024-04-22T13:42:34+00:00",
-            "sha1": "c2e80ebbd047818f709174e7276d7a112aed78ed",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "7483454ed7b130677bfb0c33e4c53832d08f45bc",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c2e80ebbd047818f709174e7276d7a112aed78ed/1.20.5-rc3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7483454ed7b130677bfb0c33e4c53832d08f45bc/1.20.5-rc3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-rc2",
             "releaseTime": "2024-04-19T13:13:15+00:00",
-            "sha1": "9060a2341198de1b0da9daee7531e6d239e874c1",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "f25ed60d871141ee8784ec8d9d6722c3803bee64",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9060a2341198de1b0da9daee7531e6d239e874c1/1.20.5-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f25ed60d871141ee8784ec8d9d6722c3803bee64/1.20.5-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-rc1",
             "releaseTime": "2024-04-18T11:45:40+00:00",
-            "sha1": "f1f19ba4d7307056f24f8ad6fe7920fb17c578e0",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "5392359f88b5bf7b127126d2ddfbbeddcdf2a9f9",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f1f19ba4d7307056f24f8ad6fe7920fb17c578e0/1.20.5-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5392359f88b5bf7b127126d2ddfbbeddcdf2a9f9/1.20.5-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-pre4",
             "releaseTime": "2024-04-17T11:56:02+00:00",
-            "sha1": "3a36c4e05f3a2c2241cbdc4f37df36a1cd8dc91d",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "67d4a6af5f0dfd8687fd1f45fd88737c796fc23e",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3a36c4e05f3a2c2241cbdc4f37df36a1cd8dc91d/1.20.5-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/67d4a6af5f0dfd8687fd1f45fd88737c796fc23e/1.20.5-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-pre3",
             "releaseTime": "2024-04-16T11:57:30+00:00",
-            "sha1": "108d9c0be221572468a33dba0050e7cadae7762f",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "20b070fd9f6bccfe47896b3cbcaec7d6987e6d0b",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/108d9c0be221572468a33dba0050e7cadae7762f/1.20.5-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/20b070fd9f6bccfe47896b3cbcaec7d6987e6d0b/1.20.5-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-pre2",
             "releaseTime": "2024-04-15T12:36:05+00:00",
-            "sha1": "df6d0b5f2809b06f9c430da835d67347469666dd",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "5bc748406a91b4a2100a011569ee2f696de1714e",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/df6d0b5f2809b06f9c430da835d67347469666dd/1.20.5-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5bc748406a91b4a2100a011569ee2f696de1714e/1.20.5-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.5-pre1",
             "releaseTime": "2024-04-10T12:44:25+00:00",
-            "sha1": "75db63c800981095d6f3f05871577828c2b2b6ea",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "f87cb21cb951d4f52140c634e827dc409acbad7f",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/75db63c800981095d6f3f05871577828c2b2b6ea/1.20.5-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f87cb21cb951d4f52140c634e827dc409acbad7f/1.20.5-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w14a",
             "releaseTime": "2024-04-03T11:49:39+00:00",
-            "sha1": "e07c065579bbd0ac3a359640d581ced0e2baad79",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "8f95ca9eaef83e75796dd3912066cd4586eb0773",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e07c065579bbd0ac3a359640d581ced0e2baad79/24w14a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8f95ca9eaef83e75796dd3912066cd4586eb0773/24w14a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w14potato",
             "releaseTime": "2024-04-01T11:07:19+00:00",
-            "sha1": "7afffbf59058a3bd58eb65e6610b9a35e0ea195d",
-            "time": "2026-12-16T06:46:17+00:00",
+            "sha1": "13a06c1924813d5db7b56159c484bbe96549b953",
+            "time": "2026-12-17T06:46:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7afffbf59058a3bd58eb65e6610b9a35e0ea195d/24w14potato.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/13a06c1924813d5db7b56159c484bbe96549b953/24w14potato.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w13a",
             "releaseTime": "2024-03-27T14:30:20+00:00",
-            "sha1": "dff2e3eb764db601f8775db3e0fcf95dc94b5184",
-            "time": "2026-12-16T06:46:46+00:00",
+            "sha1": "fc9d391e6b5e211796012a485f110bb0f842e56d",
+            "time": "2026-12-17T06:47:15+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/dff2e3eb764db601f8775db3e0fcf95dc94b5184/24w13a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/fc9d391e6b5e211796012a485f110bb0f842e56d/24w13a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w12a",
             "releaseTime": "2024-03-20T14:38:37+00:00",
-            "sha1": "58be04c43d8a6648002abb56c62fd778bf8b9237",
-            "time": "2026-12-16T06:46:17+00:00",
+            "sha1": "6a12b84b262c5cc7bdc5ac7ea6d96bd8b4eaa274",
+            "time": "2026-12-17T06:46:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/58be04c43d8a6648002abb56c62fd778bf8b9237/24w12a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/6a12b84b262c5cc7bdc5ac7ea6d96bd8b4eaa274/24w12a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w11a",
             "releaseTime": "2024-03-14T14:21:33+00:00",
-            "sha1": "b2ebe04bce4f5f904705b2f8cdb067faeb6e8963",
-            "time": "2026-12-16T06:46:17+00:00",
+            "sha1": "acf3b96d409b32ff79512f4d14df54c035bf3d75",
+            "time": "2026-12-17T06:46:41+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b2ebe04bce4f5f904705b2f8cdb067faeb6e8963/24w11a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/acf3b96d409b32ff79512f4d14df54c035bf3d75/24w11a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w10a",
             "releaseTime": "2024-03-06T10:37:35+00:00",
-            "sha1": "ceaa006c4869542cc3f2c40b87dda391611d91b2",
-            "time": "2026-12-16T06:45:48+00:00",
+            "sha1": "93a295164fe8e62d4a6b78b8d0e4bb3cad92a721",
+            "time": "2026-12-17T06:46:08+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ceaa006c4869542cc3f2c40b87dda391611d91b2/24w10a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/93a295164fe8e62d4a6b78b8d0e4bb3cad92a721/24w10a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w09a",
             "releaseTime": "2024-02-28T12:38:12+00:00",
-            "sha1": "2bf7db3e252493fc9dadf57bbdb598c92066616e",
-            "time": "2026-12-16T06:45:48+00:00",
+            "sha1": "8e8ce49d22a40123ea7827376889facfe2d3c166",
+            "time": "2026-12-17T06:46:08+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2bf7db3e252493fc9dadf57bbdb598c92066616e/24w09a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8e8ce49d22a40123ea7827376889facfe2d3c166/24w09a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w07a",
             "releaseTime": "2024-02-14T12:51:01+00:00",
-            "sha1": "d0b6bbe17543c96945cf173c74967acad5a2b2c8",
-            "time": "2026-12-16T06:45:20+00:00",
+            "sha1": "2668235c9296e1c0ab6928944d61ac3cacee0bad",
+            "time": "2026-12-17T06:45:34+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d0b6bbe17543c96945cf173c74967acad5a2b2c8/24w07a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2668235c9296e1c0ab6928944d61ac3cacee0bad/24w07a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w06a",
             "releaseTime": "2024-02-07T14:47:18+00:00",
-            "sha1": "20ec345f9c4ef0bc2e22ce4c25ead7924deb1b0c",
-            "time": "2026-12-16T06:45:20+00:00",
+            "sha1": "405be3380bab2080cb0959af34f56f4f7681539c",
+            "time": "2026-12-17T06:45:34+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/20ec345f9c4ef0bc2e22ce4c25ead7924deb1b0c/24w06a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/405be3380bab2080cb0959af34f56f4f7681539c/24w06a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w05b",
             "releaseTime": "2024-02-01T12:55:14+00:00",
-            "sha1": "a89664dc8f2e8eb801d0f1d27c4126d38788f413",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "0ef5e8ff8900bc0a32bc1efe6fdd2c0450eb93d9",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a89664dc8f2e8eb801d0f1d27c4126d38788f413/24w05b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0ef5e8ff8900bc0a32bc1efe6fdd2c0450eb93d9/24w05b.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w05a",
             "releaseTime": "2024-01-31T13:05:26+00:00",
-            "sha1": "b4c7cc632e9a643cfcd63fe3a028474325fe8b6d",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "9d536fd9634fb8958a7c32ed553ccafc3e2964b6",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b4c7cc632e9a643cfcd63fe3a028474325fe8b6d/24w05a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9d536fd9634fb8958a7c32ed553ccafc3e2964b6/24w05a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w04a",
             "releaseTime": "2024-01-24T13:42:45+00:00",
-            "sha1": "7f28cb94b4b4fa207e1d9f944db1dfd8a7515d42",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "c156ab4024d64f6752c75576a051292b0f7a5155",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7f28cb94b4b4fa207e1d9f944db1dfd8a7515d42/24w04a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/c156ab4024d64f6752c75576a051292b0f7a5155/24w04a.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w03b",
             "releaseTime": "2024-01-18T12:42:37+00:00",
-            "sha1": "14f7f25da271bf8babf4a54b4039413c685e255d",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "1e96f714c118731264b26f15df1142e9387c13bc",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/14f7f25da271bf8babf4a54b4039413c685e255d/24w03b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/1e96f714c118731264b26f15df1142e9387c13bc/24w03b.json"
         },
         {
             "complianceLevel": 1,
             "id": "24w03a",
             "releaseTime": "2024-01-17T13:19:20+00:00",
-            "sha1": "3dc89a3a2cb8b14f5537dcf83545111ee67af4d3",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "470a288cba37f62bed11262168b959fb565dbfb5",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3dc89a3a2cb8b14f5537dcf83545111ee67af4d3/24w03a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/470a288cba37f62bed11262168b959fb565dbfb5/24w03a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w51b",
             "releaseTime": "2023-12-18T15:39:14+00:00",
-            "sha1": "770a5b75ec7f29bc7c36cc97b843cad7124ab511",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "bbbc4ac4503f49e69bdde30d337c34f5abcd291f",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/770a5b75ec7f29bc7c36cc97b843cad7124ab511/23w51b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bbbc4ac4503f49e69bdde30d337c34f5abcd291f/23w51b.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w51a",
             "releaseTime": "2023-12-18T13:36:46+00:00",
-            "sha1": "b29290975cbeff7a230bbffc9b61a89b547ba33c",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "f18f7b668810a640f2c6fcebaf2f1bf3efce6520",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b29290975cbeff7a230bbffc9b61a89b547ba33c/23w51a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f18f7b668810a640f2c6fcebaf2f1bf3efce6520/23w51a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.4",
             "releaseTime": "2023-12-07T12:56:20+00:00",
-            "sha1": "0f3938ac9087c293f585bb596efcea9afe5cf6c1",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "3a2363d905815b524c8853f60d7b38cb264309c6",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/0f3938ac9087c293f585bb596efcea9afe5cf6c1/1.20.4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/3a2363d905815b524c8853f60d7b38cb264309c6/1.20.4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.4-rc1",
             "releaseTime": "2023-12-06T14:38:01+00:00",
-            "sha1": "0a03c4156a073dae547a1748c093df7a35ee5579",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "a4304758e9fa5865f3bce08604d62da2ebad07b2",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/0a03c4156a073dae547a1748c093df7a35ee5579/1.20.4-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a4304758e9fa5865f3bce08604d62da2ebad07b2/1.20.4-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.3",
             "releaseTime": "2023-12-04T12:10:32+00:00",
-            "sha1": "1c55c8d43eed910e4fa1f90373fed27d2fdfa12a",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "2f2a84f2d368f2a52cccf83a427de68786f6882c",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/1c55c8d43eed910e4fa1f90373fed27d2fdfa12a/1.20.3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2f2a84f2d368f2a52cccf83a427de68786f6882c/1.20.3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.3-rc1",
             "releaseTime": "2023-11-30T13:41:45+00:00",
-            "sha1": "077dce83aa6ef0e0ff9aa5d086ec9134c61cb39a",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "b1536152ece6967a94e43cd28a6961525a2a6d1e",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/077dce83aa6ef0e0ff9aa5d086ec9134c61cb39a/1.20.3-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b1536152ece6967a94e43cd28a6961525a2a6d1e/1.20.3-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.3-pre4",
             "releaseTime": "2023-11-28T13:47:32+00:00",
-            "sha1": "68c9e6027522142494bdc53c127b5737cd48de92",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "388e24a97a49834d476773cae3b35691175839c8",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/68c9e6027522142494bdc53c127b5737cd48de92/1.20.3-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/388e24a97a49834d476773cae3b35691175839c8/1.20.3-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.3-pre3",
             "releaseTime": "2023-11-27T14:24:36+00:00",
-            "sha1": "35d1a391afce19a03a2e6a9567979a7788fbb969",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "157296566f668e13b79c727fb0baf6e859c940fb",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/35d1a391afce19a03a2e6a9567979a7788fbb969/1.20.3-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/157296566f668e13b79c727fb0baf6e859c940fb/1.20.3-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.3-pre2",
             "releaseTime": "2023-11-22T12:21:26+00:00",
-            "sha1": "16bf48c9355217169cb088b5a56ef87eaf74532b",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "e5c4007e5c566925412a9be307214cf998787a15",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/16bf48c9355217169cb088b5a56ef87eaf74532b/1.20.3-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e5c4007e5c566925412a9be307214cf998787a15/1.20.3-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.3-pre1",
             "releaseTime": "2023-11-20T15:40:14+00:00",
-            "sha1": "9fb7411269538a49e494e5e01938783c460c7e79",
-            "time": "2026-12-16T06:44:51+00:00",
+            "sha1": "e7ffc290e5e687705774ac10eba6cf1a767ea997",
+            "time": "2026-12-17T06:45:01+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9fb7411269538a49e494e5e01938783c460c7e79/1.20.3-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e7ffc290e5e687705774ac10eba6cf1a767ea997/1.20.3-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w46a",
             "releaseTime": "2023-11-16T14:11:33+00:00",
-            "sha1": "0ff1a079653228462981e555deb2f6d88ded1f98",
-            "time": "2026-12-16T06:44:22+00:00",
+            "sha1": "70a26f9da7cd47f9853f2d06f8a3f70e81c0f154",
+            "time": "2026-12-17T06:44:28+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/0ff1a079653228462981e555deb2f6d88ded1f98/23w46a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/70a26f9da7cd47f9853f2d06f8a3f70e81c0f154/23w46a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w45a",
             "releaseTime": "2023-11-08T13:59:58+00:00",
-            "sha1": "2bc63ec0e6bdf3c1c95b8f0a3f536edbf7514e92",
-            "time": "2026-12-16T06:44:22+00:00",
+            "sha1": "b1ebea55af2b08959e0b98b822fff318e6f41e32",
+            "time": "2026-12-17T06:44:28+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2bc63ec0e6bdf3c1c95b8f0a3f536edbf7514e92/23w45a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b1ebea55af2b08959e0b98b822fff318e6f41e32/23w45a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w44a",
             "releaseTime": "2023-11-01T12:30:52+00:00",
-            "sha1": "4415e45cdb10b854982017bc145181dc284a412c",
-            "time": "2026-12-16T06:43:54+00:00",
+            "sha1": "78a122945969397f58667585a843b740780f960f",
+            "time": "2026-12-17T06:43:55+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4415e45cdb10b854982017bc145181dc284a412c/23w44a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/78a122945969397f58667585a843b740780f960f/23w44a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w43b",
             "releaseTime": "2023-10-26T13:46:16+00:00",
-            "sha1": "b94728766cbbd431438400423858dc082f4c9187",
-            "time": "2026-12-16T06:43:54+00:00",
+            "sha1": "a8f9c9bf58b51b735c2ff6c2d419d5229edacf55",
+            "time": "2026-12-17T06:43:55+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b94728766cbbd431438400423858dc082f4c9187/23w43b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a8f9c9bf58b51b735c2ff6c2d419d5229edacf55/23w43b.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w43a",
             "releaseTime": "2023-10-25T13:34:37+00:00",
-            "sha1": "253edad2aa41f44c93ffe598f1c238c316a4da33",
-            "time": "2026-12-16T06:43:54+00:00",
+            "sha1": "a060147aee92f0d337cf4dfe0df246c61dd8a1bd",
+            "time": "2026-12-17T06:43:55+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/253edad2aa41f44c93ffe598f1c238c316a4da33/23w43a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a060147aee92f0d337cf4dfe0df246c61dd8a1bd/23w43a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w42a",
             "releaseTime": "2023-10-18T11:37:28+00:00",
-            "sha1": "e62c6466b0b98e2395507d4646c1a09e5acec77d",
-            "time": "2026-12-16T07:01:37+00:00",
+            "sha1": "7ac9d3c871876100fb2f6f7f73878dc0bcc21d77",
+            "time": "2026-12-17T07:04:31+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/e62c6466b0b98e2395507d4646c1a09e5acec77d/23w42a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7ac9d3c871876100fb2f6f7f73878dc0bcc21d77/23w42a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w41a",
             "releaseTime": "2023-10-11T12:32:46+00:00",
-            "sha1": "4681a890d2e03f71b91567045b99d26d17aae006",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "404679036e43df5883b782694ec9770c90f31f44",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4681a890d2e03f71b91567045b99d26d17aae006/23w41a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/404679036e43df5883b782694ec9770c90f31f44/23w41a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w40a",
             "releaseTime": "2023-10-04T12:48:53+00:00",
-            "sha1": "fd6aa5c99dddee8fa81c4884daf7e68bb59f9d1f",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "d975a801e43a06790ebb00341f22f7d00410b234",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/fd6aa5c99dddee8fa81c4884daf7e68bb59f9d1f/23w40a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d975a801e43a06790ebb00341f22f7d00410b234/23w40a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2",
             "releaseTime": "2023-09-20T09:02:57+00:00",
-            "sha1": "e18afc338e995671c787fa06c208ef430490ef40",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "0aa8977deae260774de557c046f15bae6ecf6e58",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/e18afc338e995671c787fa06c208ef430490ef40/1.20.2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0aa8977deae260774de557c046f15bae6ecf6e58/1.20.2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2-rc2",
             "releaseTime": "2023-09-18T12:34:57+00:00",
-            "sha1": "3de71a0ac76d035af1802006aeb97b1179d38486",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "30edadebc687a670d3728d4b3825190458cdc5ed",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3de71a0ac76d035af1802006aeb97b1179d38486/1.20.2-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/30edadebc687a670d3728d4b3825190458cdc5ed/1.20.2-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2-rc1",
             "releaseTime": "2023-09-15T13:10:30+00:00",
-            "sha1": "163a34b6261803bd23c7970364c650c73f920702",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "b69df1159449be83861d958a8eedf7af34cc0ba2",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/163a34b6261803bd23c7970364c650c73f920702/1.20.2-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b69df1159449be83861d958a8eedf7af34cc0ba2/1.20.2-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2-pre4",
             "releaseTime": "2023-09-13T15:06:51+00:00",
-            "sha1": "66fc334fe1e2c2dcaf20d82ae25de462793581ab",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "069ef5d37c0156327e512f3034fdb386599c6612",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/66fc334fe1e2c2dcaf20d82ae25de462793581ab/1.20.2-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/069ef5d37c0156327e512f3034fdb386599c6612/1.20.2-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2-pre3",
             "releaseTime": "2023-09-12T12:15:08+00:00",
-            "sha1": "cd03c4da8411c056191b7a26a4afcfe2fbb9dcfd",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "dbaa973f39a1b668acbb4fef66a55226a4b98b15",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/cd03c4da8411c056191b7a26a4afcfe2fbb9dcfd/1.20.2-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/dbaa973f39a1b668acbb4fef66a55226a4b98b15/1.20.2-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2-pre2",
             "releaseTime": "2023-09-07T12:42:32+00:00",
-            "sha1": "bef59b2e8529e4bff75ddc73278d81b6cf55c49e",
-            "time": "2026-12-16T07:01:09+00:00",
+            "sha1": "96bdb11005bcbe17e19815626cc7fdbaa54ed61d",
+            "time": "2026-12-17T07:04:00+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/bef59b2e8529e4bff75ddc73278d81b6cf55c49e/1.20.2-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/96bdb11005bcbe17e19815626cc7fdbaa54ed61d/1.20.2-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.2-pre1",
             "releaseTime": "2023-09-05T12:06:20+00:00",
-            "sha1": "b6788df6e3f02104d563a7fbec88048b17bacb9e",
-            "time": "2026-12-16T07:00:42+00:00",
+            "sha1": "2e6a6451a41e0f830f9c5627e219878b59b93c33",
+            "time": "2026-12-17T07:03:28+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/b6788df6e3f02104d563a7fbec88048b17bacb9e/1.20.2-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2e6a6451a41e0f830f9c5627e219878b59b93c33/1.20.2-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w35a",
             "releaseTime": "2023-08-30T11:24:35+00:00",
-            "sha1": "7d9689433c9a1261921be8a5e173889b0a3caaaf",
-            "time": "2026-12-16T07:00:42+00:00",
+            "sha1": "d7b508c694c6d909ee093f20b249ad2adc5a353c",
+            "time": "2026-12-17T07:03:28+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7d9689433c9a1261921be8a5e173889b0a3caaaf/23w35a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d7b508c694c6d909ee093f20b249ad2adc5a353c/23w35a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w33a",
             "releaseTime": "2023-08-17T11:39:08+00:00",
-            "sha1": "1b77de31125430da02dddc4148bb4f3c7a88fd00",
-            "time": "2026-12-16T07:00:42+00:00",
+            "sha1": "1409a67666912a0e7b08ead296b52276ab782cc2",
+            "time": "2026-12-17T07:03:28+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/1b77de31125430da02dddc4148bb4f3c7a88fd00/23w33a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/1409a67666912a0e7b08ead296b52276ab782cc2/23w33a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w32a",
             "releaseTime": "2023-08-09T12:14:25+00:00",
-            "sha1": "ba34d0182bd9a58f35fc8d8c2f104ca4ca5519fc",
-            "time": "2026-12-16T07:00:42+00:00",
+            "sha1": "9364e61788e7fa155cc6837da16029b88bf5b923",
+            "time": "2026-12-17T07:03:28+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ba34d0182bd9a58f35fc8d8c2f104ca4ca5519fc/23w32a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/9364e61788e7fa155cc6837da16029b88bf5b923/23w32a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w31a",
             "releaseTime": "2023-08-01T10:03:13+00:00",
-            "sha1": "98ccc56f14c659fdd1719e6afc78f135dbab0012",
-            "time": "2026-12-16T07:00:15+00:00",
+            "sha1": "693ea4820f6b07c11b7731530381d97627472203",
+            "time": "2026-12-17T07:02:57+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/98ccc56f14c659fdd1719e6afc78f135dbab0012/23w31a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/693ea4820f6b07c11b7731530381d97627472203/23w31a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.1",
             "releaseTime": "2023-06-12T13:25:51+00:00",
-            "sha1": "2d138e76355915681e98482e9364f659acecc2d8",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "7d22ec1fc932b4fcd0606ad7d076e47c31bb98c9",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/2d138e76355915681e98482e9364f659acecc2d8/1.20.1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7d22ec1fc932b4fcd0606ad7d076e47c31bb98c9/1.20.1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20.1-rc1",
             "releaseTime": "2023-06-09T14:15:49+00:00",
-            "sha1": "3c2f971beffaa66dfddb665cf9454517cfa9977c",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "5661f5434dd3675e360ac732ff892715d4662041",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/3c2f971beffaa66dfddb665cf9454517cfa9977c/1.20.1-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5661f5434dd3675e360ac732ff892715d4662041/1.20.1-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20",
             "releaseTime": "2023-06-02T08:36:17+00:00",
-            "sha1": "c33b674198f689329ba09496c8bef2c4ac4d9c8b",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "0cd3bda70c9fffa796986d3a89f94cf1d69f9a38",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/c33b674198f689329ba09496c8bef2c4ac4d9c8b/1.20.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0cd3bda70c9fffa796986d3a89f94cf1d69f9a38/1.20.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-rc1",
             "releaseTime": "2023-05-31T12:33:33+00:00",
-            "sha1": "07385c2688b50b13581c754d193db20e2f2fa7a5",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "e3071154605fc141bf1edab8d60a05026b4cf813",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/07385c2688b50b13581c754d193db20e2f2fa7a5/1.20-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e3071154605fc141bf1edab8d60a05026b4cf813/1.20-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre7",
             "releaseTime": "2023-05-29T13:44:34+00:00",
-            "sha1": "ddf58d73af5300e84b1c6421042283f154085601",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "764dac4f97313929a7862ea666abd3bece715b82",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ddf58d73af5300e84b1c6421042283f154085601/1.20-pre7.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/764dac4f97313929a7862ea666abd3bece715b82/1.20-pre7.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre6",
             "releaseTime": "2023-05-25T12:22:00+00:00",
-            "sha1": "d070c8e352e7c47e33936d0b6a6faebe9652e3ac",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "ebbed99d66b045e0bfa117c53929f2c9509595ab",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d070c8e352e7c47e33936d0b6a6faebe9652e3ac/1.20-pre6.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ebbed99d66b045e0bfa117c53929f2c9509595ab/1.20-pre6.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre5",
             "releaseTime": "2023-05-23T12:22:52+00:00",
-            "sha1": "7c983926b2440ad1212ae0d5a1022cc2a671df42",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "d44c6ce6f7b16d4221d7216041c37a756440afc3",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7c983926b2440ad1212ae0d5a1022cc2a671df42/1.20-pre5.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/d44c6ce6f7b16d4221d7216041c37a756440afc3/1.20-pre5.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre4",
             "releaseTime": "2023-05-19T13:13:45+00:00",
-            "sha1": "9f87515befd7305427aaf1652fda74d11808fe1b",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "6a5e9598d1a88ebae56c841fa24ade3c8bcb927c",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9f87515befd7305427aaf1652fda74d11808fe1b/1.20-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/6a5e9598d1a88ebae56c841fa24ade3c8bcb927c/1.20-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre3",
             "releaseTime": "2023-05-19T11:39:46+00:00",
-            "sha1": "db8347773437f1ae540e9afe9b8f1690649ccfcf",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "85881f05cccfa4b84e0f85b914e8a172cce3c4eb",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/db8347773437f1ae540e9afe9b8f1690649ccfcf/1.20-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/85881f05cccfa4b84e0f85b914e8a172cce3c4eb/1.20-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre2",
             "releaseTime": "2023-05-16T11:34:54+00:00",
-            "sha1": "dff94984a7f465e6459334fa6fcb957b11c5e29f",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "b78269492e3a9b81d0e14d4c495e7463f53efa4d",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/dff94984a7f465e6459334fa6fcb957b11c5e29f/1.20-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b78269492e3a9b81d0e14d4c495e7463f53efa4d/1.20-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.20-pre1",
             "releaseTime": "2023-05-10T12:19:34+00:00",
-            "sha1": "1375d3fc6bd1dd6dde229d005950b9d2b0adbcea",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "dded9be2690c39bb3e552a77419bd530dd6857c6",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/1375d3fc6bd1dd6dde229d005950b9d2b0adbcea/1.20-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/dded9be2690c39bb3e552a77419bd530dd6857c6/1.20-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w18a",
             "releaseTime": "2023-05-03T11:29:26+00:00",
-            "sha1": "20ac931ff7d5bd43cb0e71bc4a218c643d2ef321",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "4d99a9f700356b6b0d2788f860ab7dcd39f20d64",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/20ac931ff7d5bd43cb0e71bc4a218c643d2ef321/23w18a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/4d99a9f700356b6b0d2788f860ab7dcd39f20d64/23w18a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w17a",
             "releaseTime": "2023-04-26T12:09:48+00:00",
-            "sha1": "c6e55139a9fc198d8a060a59873abc1becca5f64",
-            "time": "2026-12-16T06:59:48+00:00",
+            "sha1": "a45c0919722c7bd486f3bc7cc4bacb2bbc987fde",
+            "time": "2026-12-17T07:02:26+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/c6e55139a9fc198d8a060a59873abc1becca5f64/23w17a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/a45c0919722c7bd486f3bc7cc4bacb2bbc987fde/23w17a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w16a",
             "releaseTime": "2023-04-20T11:55:19+00:00",
-            "sha1": "15a20c4110ad962377fd9cb9cf40880816316767",
-            "time": "2026-12-16T06:59:20+00:00",
+            "sha1": "2f712ba3e49bcca4fdfa32e21eede04202f6848d",
+            "time": "2026-12-17T07:01:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/15a20c4110ad962377fd9cb9cf40880816316767/23w16a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/2f712ba3e49bcca4fdfa32e21eede04202f6848d/23w16a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w14a",
             "releaseTime": "2023-04-05T12:05:17+00:00",
-            "sha1": "ebe7c66b17927a7b668461ea9f794b0de239c36b",
-            "time": "2026-12-16T06:59:20+00:00",
+            "sha1": "ef7b996c3a3a01013a8504f45bb8540a0189095e",
+            "time": "2026-12-17T07:01:54+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/ebe7c66b17927a7b668461ea9f794b0de239c36b/23w14a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ef7b996c3a3a01013a8504f45bb8540a0189095e/23w14a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w13a_or_b",
             "releaseTime": "2023-04-01T12:52:18+00:00",
-            "sha1": "4ef4dad943f46488c2f82ede556eab166828f452",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "21727b3baaebd31c05a7fd9c64f5be7e6cda351c",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/4ef4dad943f46488c2f82ede556eab166828f452/23w13a_or_b.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/21727b3baaebd31c05a7fd9c64f5be7e6cda351c/23w13a_or_b.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w13a",
             "releaseTime": "2023-03-29T13:54:16+00:00",
-            "sha1": "52fdbfd5c0f139948b7aff441385efe890f2b4e8",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "62b89c42f625f7558a5272b9b20d31a1b1f1b5d5",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/52fdbfd5c0f139948b7aff441385efe890f2b4e8/23w13a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/62b89c42f625f7558a5272b9b20d31a1b1f1b5d5/23w13a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w12a",
             "releaseTime": "2023-03-22T13:28:42+00:00",
-            "sha1": "a78fe3f8cd673ae821cd88e503e0232e5e5cee7f",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "4e861a96b5278bae400154d83ad918f993fb659c",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/a78fe3f8cd673ae821cd88e503e0232e5e5cee7f/23w12a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/4e861a96b5278bae400154d83ad918f993fb659c/23w12a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4",
             "releaseTime": "2023-03-14T12:56:18+00:00",
-            "sha1": "7301eefbcb1377c24bb2a4010d8fc53a2d8dc2e8",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "b9e082c2eab298e272a48877fd5c51deea627ecb",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/7301eefbcb1377c24bb2a4010d8fc53a2d8dc2e8/1.19.4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/b9e082c2eab298e272a48877fd5c51deea627ecb/1.19.4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-rc3",
             "releaseTime": "2023-03-13T10:03:11+00:00",
-            "sha1": "43578684277f4275f6a3a73629078aba603d0df8",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "23660c3854b70849fa9723ba6f04dd92332267a6",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/43578684277f4275f6a3a73629078aba603d0df8/1.19.4-rc3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/23660c3854b70849fa9723ba6f04dd92332267a6/1.19.4-rc3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-rc2",
             "releaseTime": "2023-03-10T12:42:54+00:00",
-            "sha1": "d1d91047a515063ef2a56213135aa5bd59b039aa",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "63a046bdcc8cbd70471ebfa57045380809220568",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d1d91047a515063ef2a56213135aa5bd59b039aa/1.19.4-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/63a046bdcc8cbd70471ebfa57045380809220568/1.19.4-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-rc1",
             "releaseTime": "2023-03-09T14:35:50+00:00",
-            "sha1": "9eff53da61456b58cde12346367680e4c0262bc2",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "135c1d1d50940e900708d1debe776e7db2827f2e",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9eff53da61456b58cde12346367680e4c0262bc2/1.19.4-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/135c1d1d50940e900708d1debe776e7db2827f2e/1.19.4-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-pre4",
             "releaseTime": "2023-03-08T13:08:22+00:00",
-            "sha1": "7c5c0fc5fdb8b8c4e3ddb5e90bb43c759e908ec0",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "423a34d934b43078a07a82a17d57f5225def1472",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7c5c0fc5fdb8b8c4e3ddb5e90bb43c759e908ec0/1.19.4-pre4.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/423a34d934b43078a07a82a17d57f5225def1472/1.19.4-pre4.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-pre3",
             "releaseTime": "2023-03-01T14:11:05+00:00",
-            "sha1": "87b0626243ae1e1e442c4dd7c81fc5866fae7233",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "80f0d0d99aab9d37e78eabba6824856b6af1ade5",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/87b0626243ae1e1e442c4dd7c81fc5866fae7233/1.19.4-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/80f0d0d99aab9d37e78eabba6824856b6af1ade5/1.19.4-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-pre2",
             "releaseTime": "2023-02-27T13:38:53+00:00",
-            "sha1": "fafe4871e5d6b33fcf6a3f4c7f98f3c648119771",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "0e195deafff89aa2a0d11a27fc86b35dbada03ba",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/fafe4871e5d6b33fcf6a3f4c7f98f3c648119771/1.19.4-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0e195deafff89aa2a0d11a27fc86b35dbada03ba/1.19.4-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.4-pre1",
             "releaseTime": "2023-02-22T16:00:34+00:00",
-            "sha1": "f692637395171565e981c0a35dc370c1759892fb",
-            "time": "2026-12-16T06:54:22+00:00",
+            "sha1": "ca8f303e19bdd0e21edb2110da1a2f9a2e3c89db",
+            "time": "2026-12-17T06:56:12+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/f692637395171565e981c0a35dc370c1759892fb/1.19.4-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ca8f303e19bdd0e21edb2110da1a2f9a2e3c89db/1.19.4-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w07a",
             "releaseTime": "2023-02-15T14:32:29+00:00",
-            "sha1": "d4b1c964f04733640fd34523a7e5f2d83331afa4",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "0f23e04fb64891414fddde6b94100e3213dd2374",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/d4b1c964f04733640fd34523a7e5f2d83331afa4/23w07a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0f23e04fb64891414fddde6b94100e3213dd2374/23w07a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w06a",
             "releaseTime": "2023-02-08T15:00:04+00:00",
-            "sha1": "7dcde257ccc4d72eb29246fbf2cb1d40d6255c97",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "8d799a59a34ef60cf4a2ff3f951c486ffc084dfa",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7dcde257ccc4d72eb29246fbf2cb1d40d6255c97/23w06a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8d799a59a34ef60cf4a2ff3f951c486ffc084dfa/23w06a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w05a",
             "releaseTime": "2023-02-01T14:20:33+00:00",
-            "sha1": "0734c61c400ad47905897b88a98976aec6d22cb5",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "8d4407afe2d7b3fde751982d21be23dce8c98d56",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/0734c61c400ad47905897b88a98976aec6d22cb5/23w05a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/8d4407afe2d7b3fde751982d21be23dce8c98d56/23w05a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w04a",
             "releaseTime": "2023-01-24T15:19:06+00:00",
-            "sha1": "0f6ab4ce1bf94e2d40e154e36ccef9ea993462ea",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "bea3cf1964db82cca225bebca30a2da9c871e9de",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/0f6ab4ce1bf94e2d40e154e36ccef9ea993462ea/23w04a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/bea3cf1964db82cca225bebca30a2da9c871e9de/23w04a.json"
         },
         {
             "complianceLevel": 1,
             "id": "23w03a",
             "releaseTime": "2023-01-18T13:10:31+00:00",
-            "sha1": "9ea0d04df359860a8129af88783bf3ace3a6a426",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "6bd057d5cfeadf6e1cdac39a4d66790f72a4d631",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/9ea0d04df359860a8129af88783bf3ace3a6a426/23w03a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/6bd057d5cfeadf6e1cdac39a4d66790f72a4d631/23w03a.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3",
             "releaseTime": "2022-12-07T08:17:18+00:00",
-            "sha1": "05563905f413dca6086ae482bdf8766705e6f474",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "f5762bc0e754b0e7e693d1dfe4c77b456ada8265",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "release",
-            "url": "https://piston-meta.mojang.com/v1/packages/05563905f413dca6086ae482bdf8766705e6f474/1.19.3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/f5762bc0e754b0e7e693d1dfe4c77b456ada8265/1.19.3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3-rc3",
             "releaseTime": "2022-12-06T10:24:01+00:00",
-            "sha1": "19a723e95a06fb159f3a515cf6e4a0cabc7d1de9",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "060758e48b11828700777659440c0c9ebbc134aa",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/19a723e95a06fb159f3a515cf6e4a0cabc7d1de9/1.19.3-rc3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/060758e48b11828700777659440c0c9ebbc134aa/1.19.3-rc3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3-rc2",
             "releaseTime": "2022-12-05T13:21:34+00:00",
-            "sha1": "49a3e390a47c0c60d8428d58214ec1500ee483dd",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "ac96518ed1e380140fae96c7224433910bc87fce",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/49a3e390a47c0c60d8428d58214ec1500ee483dd/1.19.3-rc2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ac96518ed1e380140fae96c7224433910bc87fce/1.19.3-rc2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3-rc1",
             "releaseTime": "2022-12-01T13:45:18+00:00",
-            "sha1": "81aaafe0d7af4432718dbbbdfa509ba6087ef784",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "e9f35052e7fcd53c0466fbea2225755546e6f48e",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/81aaafe0d7af4432718dbbbdfa509ba6087ef784/1.19.3-rc1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/e9f35052e7fcd53c0466fbea2225755546e6f48e/1.19.3-rc1.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3-pre3",
             "releaseTime": "2022-11-29T14:28:08+00:00",
-            "sha1": "306609f29d9683d152fcf1d03ee4a7983b7119b0",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "7af4ebff82212437f1b892ffb122096c8e8493bf",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/306609f29d9683d152fcf1d03ee4a7983b7119b0/1.19.3-pre3.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/7af4ebff82212437f1b892ffb122096c8e8493bf/1.19.3-pre3.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3-pre2",
             "releaseTime": "2022-11-23T16:12:25+00:00",
-            "sha1": "7b48aa24e63c752d1e6127c9ed34128e274ac76e",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "93bda83670fa2a8fe55dda56ee4286ea54d6d08d",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7b48aa24e63c752d1e6127c9ed34128e274ac76e/1.19.3-pre2.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/93bda83670fa2a8fe55dda56ee4286ea54d6d08d/1.19.3-pre2.json"
         },
         {
             "complianceLevel": 1,
             "id": "1.19.3-pre1",
             "releaseTime": "2022-11-22T13:59:37+00:00",
-            "sha1": "7178cc0104676ac6c5d8db24dd2c45fd9f2d3500",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "79f36400a372d929faa9d9ffe5d458ead2dcb6fb",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/7178cc0104676ac6c5d8db24dd2c45fd9f2d3500/1.19.3-pre1.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/79f36400a372d929faa9d9ffe5d458ead2dcb6fb/1.19.3-pre1.json"
         },
         {
             "complianceLevel": 1,
             "id": "22w46a",
             "releaseTime": "2022-11-16T13:32:50+00:00",
-            "sha1": "8fc1842017847f183ab9adb46b93f39e4ee8703c",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "5e6b2969edb5cb80c56562908d9afe8005bd8f03",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/8fc1842017847f183ab9adb46b93f39e4ee8703c/22w46a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/5e6b2969edb5cb80c56562908d9afe8005bd8f03/22w46a.json"
         },
         {
             "complianceLevel": 1,
             "id": "22w45a",
             "releaseTime": "2022-11-09T14:30:16+00:00",
-            "sha1": "12869fe3f065f700e3795e6e5ae341f99431f6ea",
-            "time": "2026-12-16T06:48:38+00:00",
+            "sha1": "0fa16a80bafb2b25467a3b05edac5095b4479f10",
+            "time": "2026-12-17T06:49:29+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/12869fe3f065f700e3795e6e5ae341f99431f6ea/22w45a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/0fa16a80bafb2b25467a3b05edac5095b4479f10/22w45a.json"
         },
         {
             "complianceLevel": 1,
             "id": "22w44a",
             "releaseTime": "2022-11-02T13:15:43+00:00",
-            "sha1": "81feb5352b08b5113b6a0edd6c382e82d3e693de",
-            "time": "2026-12-16T06:43:27+00:00",
+            "sha1": "752142254b138876373c3eb065cd9464d0c79bfe",
+            "time": "2026-12-17T06:43:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/81feb5352b08b5113b6a0edd6c382e82d3e693de/22w44a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/752142254b138876373c3eb065cd9464d0c79bfe/22w44a.json"
         },
         {
             "complianceLevel": 1,
             "id": "22w43a",
             "releaseTime": "2022-10-26T11:55:59+00:00",
-            "sha1": "2dd995b85df80aa7096447cfac4268e2e6bd875a",
-            "time": "2026-12-16T06:43:27+00:00",
+            "sha1": "ff321a4be3dd9a47a6f07143fe25db29a4b8fbc9",
+            "time": "2026-12-17T06:43:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/2dd995b85df80aa7096447cfac4268e2e6bd875a/22w43a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/ff321a4be3dd9a47a6f07143fe25db29a4b8fbc9/22w43a.json"
         },
         {
             "complianceLevel": 1,
             "id": "22w42a",
             "releaseTime": "2022-10-19T09:34:22+00:00",
-            "sha1": "29965b285f26a1773643df004cf6927b88cfc5ab",
-            "time": "2026-12-16T06:43:27+00:00",
+            "sha1": "3f5b2e69394e3b1d6ec30c749995a715d7288fd2",
+            "time": "2026-12-17T06:43:22+00:00",
             "type": "snapshot",
-            "url": "https://piston-meta.mojang.com/v1/packages/29965b285f26a1773643df004cf6927b88cfc5ab/22w42a.json"
+            "url": "https://piston-meta.mojang.com/v1/packages/3f5b2e69394e3b1d6ec30c749995a715d7288fd2/22w42a.json"
         },
         {
             "complianceLevel": 1,
